@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29 00:51:29",
+  "timestamp": "2026-11-29 06:58:26",
   "location": {
     "name": "札幌",
     "region_name": "北海道エリア",
@@ -61,12 +61,33 @@
   },
   "earthquake": {
     "status": "NORMAL",
-    "shindo": "1",
-    "time": "2026-11-29 08:14",
-    "place": "茨城県沖",
-    "magnitude": "3.4",
+    "shindo": "3",
+    "time": "2026-11-29 13:17",
+    "place": "沖縄本島近海",
+    "magnitude": "4.7",
     "raw_url": "https://www.data.jma.go.jp/multi/quake/?lang=jp",
     "history": [
+      {
+        "time": "2026-11-29 13:17",
+        "place": "沖縄本島近海",
+        "shindo": "3",
+        "magnitude": "4.7",
+        "maxScale": 30
+      },
+      {
+        "time": "2026-11-29 13:17",
+        "place": "沖縄本島近海",
+        "shindo": "-",
+        "magnitude": "4.7",
+        "maxScale": -1
+      },
+      {
+        "time": "2026-11-29 13:17",
+        "place": "震源情報なし",
+        "shindo": "3",
+        "magnitude": "-",
+        "maxScale": 30
+      },
       {
         "time": "2026-11-29 08:14",
         "place": "茨城県沖",
@@ -115,27 +136,6 @@
         "shindo": "1",
         "magnitude": "2.4",
         "maxScale": 10
-      },
-      {
-        "time": "2026-11-28 09:54",
-        "place": "高知県西部",
-        "shindo": "1",
-        "magnitude": "3.2",
-        "maxScale": 10
-      },
-      {
-        "time": "2026-11-28 04:32",
-        "place": "根室地方南部",
-        "shindo": "1",
-        "magnitude": "3.1",
-        "maxScale": 10
-      },
-      {
-        "time": "2026-11-28 02:19",
-        "place": "熊本県天草・芦北地方",
-        "shindo": "1",
-        "magnitude": "2.3",
-        "maxScale": 10
       }
     ]
   },
@@ -165,13 +165,13 @@
         "emg_warns": [],
         "warns": [],
         "notices": [
-          "雷注意報",
           "風雪注意報",
-          "大雪注意報",
+          "波浪注意報",
           "着雪注意報",
-          "波浪注意報"
+          "大雪注意報",
+          "雷注意報"
         ],
-        "summary": "雷注意報、風雪注意報、大雪注意報、着雪注意報、波浪注意報",
+        "summary": "風雪注意報、波浪注意報、着雪注意報、大雪注意報、雷注意報",
         "url": "https://typhoon.yahoo.co.jp/weather/jp/warn/1a/"
       },
       {
@@ -182,12 +182,12 @@
         "emg_warns": [],
         "warns": [],
         "notices": [
-          "波浪注意報",
           "強風注意報",
+          "着雪注意報",
           "雷注意報",
-          "着雪注意報"
+          "波浪注意報"
         ],
-        "summary": "波浪注意報、強風注意報、雷注意報、着雪注意報",
+        "summary": "強風注意報、着雪注意報、雷注意報、波浪注意報",
         "url": "https://typhoon.yahoo.co.jp/weather/jp/warn/1b/"
       },
       {
@@ -198,12 +198,12 @@
         "emg_warns": [],
         "warns": [],
         "notices": [
-          "波浪注意報",
           "強風注意報",
+          "波浪注意報",
           "風雪注意報",
           "着雪注意報"
         ],
-        "summary": "波浪注意報、強風注意報、風雪注意報、着雪注意報",
+        "summary": "強風注意報、波浪注意報、風雪注意報、着雪注意報",
         "url": "https://typhoon.yahoo.co.jp/weather/jp/warn/1c/"
       },
       {
@@ -214,10 +214,10 @@
         "emg_warns": [],
         "warns": [],
         "notices": [
-          "波浪注意報",
-          "強風注意報"
+          "強風注意報",
+          "波浪注意報"
         ],
-        "summary": "波浪注意報、強風注意報",
+        "summary": "強風注意報、波浪注意報",
         "url": "https://typhoon.yahoo.co.jp/weather/jp/warn/1d/"
       }
     ]
@@ -266,12 +266,6 @@
     "power_msg": "ほくでんNW: 停電情報なし（北海道エリア管内正常）",
     "power_outages": [
       {
-        "pref": "栃木県",
-        "region": "関東",
-        "url": "https://typhoon.yahoo.co.jp/weather/poweroutage/09/",
-        "level": "poweroutageLevel1"
-      },
-      {
         "pref": "千葉県",
         "region": "関東",
         "url": "https://typhoon.yahoo.co.jp/weather/poweroutage/12/",
@@ -281,6 +275,12 @@
         "pref": "長野県",
         "region": "信越",
         "url": "https://typhoon.yahoo.co.jp/weather/poweroutage/20/",
+        "level": "poweroutageLevel1"
+      },
+      {
+        "pref": "福井県",
+        "region": "北陸",
+        "url": "https://typhoon.yahoo.co.jp/weather/poweroutage/18/",
         "level": "poweroutageLevel1"
       },
       {
@@ -296,27 +296,15 @@
         "level": "poweroutageLevel1"
       },
       {
-        "pref": "山口県",
-        "region": "中国",
-        "url": "https://typhoon.yahoo.co.jp/weather/poweroutage/35/",
-        "level": "poweroutageLevel1"
-      },
-      {
-        "pref": "徳島県",
+        "pref": "愛媛県",
         "region": "四国",
-        "url": "https://typhoon.yahoo.co.jp/weather/poweroutage/36/",
+        "url": "https://typhoon.yahoo.co.jp/weather/poweroutage/38/",
         "level": "poweroutageLevel1"
       },
       {
-        "pref": "熊本県",
+        "pref": "長崎県",
         "region": "九州",
-        "url": "https://typhoon.yahoo.co.jp/weather/poweroutage/43/",
-        "level": "poweroutageLevel1"
-      },
-      {
-        "pref": "鹿児島県",
-        "region": "九州",
-        "url": "https://typhoon.yahoo.co.jp/weather/poweroutage/46/",
+        "url": "https://typhoon.yahoo.co.jp/weather/poweroutage/42/",
         "level": "poweroutageLevel1"
       }
     ],
@@ -425,23 +413,23 @@
   "sns_voices": [
     {
       "keyword": "通信障害",
-      "status": "NORMAL",
-      "trend": "DOWN",
-      "trend_label": "📉 やや投稿あり (様子見)",
-      "trend_class": "yellow",
-      "summary": "直近1時間の投稿数は 10 件です。",
+      "status": "ALERT",
+      "trend": "UP",
+      "trend_label": "📈 上昇傾向 (投稿急増・要警戒)",
+      "trend_class": "red",
+      "summary": "直近1時間で 19 件の関連投稿を検知。突発的な急増（スパイク）が発生しています。",
       "recent_posts": [
         {
-          "time": "11/29 00:50",
-          "text": "だって🫠？ 基本的に業者に話し聞いて🫠？ 治せるとこは自分でやるだろ普通🫠？ すぐ、来てくれるとは限らないし🫠？ 大規模 START 通信障害 END だと業者..."
+          "time": "11/29 06:55",
+          "text": "というわけで、履歴残しのYouTube built in TV の映像をどうぞ。 D.U-NET #DUNET # START 通信障害 END https:/..."
         },
         {
-          "time": "11/29 00:46",
-          "text": "グラスメイツ公式オンラインショップの START 通信障害 END は28日23時過ぎに解消致しました。 データセンターの電源設備に障害が発生し、一部サービスに..."
+          "time": "11/29 06:50",
+          "text": "なんか、接続が不安定なのよね。 繋がる時と繋がらない時とがあって、SpeedTestすると繋がってる時の速度はいつも通り出てるんだけど、繋がらないときがあるから..."
         },
         {
-          "time": "11/29 00:42",
-          "text": "@unkochan1234567 要因はともかくアメリカの空港も START 通信障害 END で5時間ほど運行停止してた 通信系はほんま何が起こるか分からん"
+          "time": "11/29 06:48",
+          "text": "@ak335 繋がらないことが続くと、乗り換えを考えたくなりますよね…。今日はドコモで START 通信障害 END が出ているみたいなので、まずは復旧を待って..."
         }
       ],
       "search_url": "https://search.yahoo.co.jp/realtime/search?p=%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3"
@@ -455,16 +443,16 @@
       "summary": "直近1時間の投稿数は 0 件です。突発的な急増はありません。",
       "recent_posts": [
         {
+          "time": "11/29 05:05",
+          "text": "START 回線障害 END からやっと復旧した！！！"
+        },
+        {
+          "time": "11/29 01:29",
+          "text": "ネット使えなくなったと思ったら、うちのアパート自体の START 回線障害 END の通知来てた ルーターの電源抜き差ししても復活しないわけだわ"
+        },
+        {
           "time": "11/28 14:25",
           "text": "START 回線障害 END っぽいなこれ"
-        },
-        {
-          "time": "11/28 13:58",
-          "text": "家の START 回線障害 END で動かんくて仕事出来ん...リアルクワイ〇ットゼロかぁ👱🏻‍♂️()"
-        },
-        {
-          "time": "11/28 13:14",
-          "text": "家の START 回線障害 END が復旧するまでFF14やめときます(みんながコマ送りに見えるくらいカクつく) 予定があった方々申し訳ないです🙇‍♂️"
         }
       ],
       "search_url": "https://search.yahoo.co.jp/realtime/search?p=%E5%9B%9E%E7%B7%9A%E9%9A%9C%E5%AE%B3"
@@ -478,16 +466,16 @@
       "summary": "直近1時間で 40 件の関連投稿を検知。突発的な急増（スパイク）が発生しています。",
       "recent_posts": [
         {
-          "time": "11/29 00:51",
-          "text": "家庭の全家電を軽々と動かす圧倒的なパワーで大規模 START 停電 END の恐怖を過去のものにするモンスター級ギア。わずか3時間で満充電できる驚異のスピードと..."
+          "time": "11/29 06:56",
+          "text": "@zke5qr その昔の初代『綱取物語』で START 停電 END （電源オフ・オン）後に電源リセットによって全盤面が「通常モード」に戻る仕様があるので、 S..."
         },
         {
-          "time": "11/29 00:50",
-          "text": "マンションの階数で迷ってる買主さんには、眺めだけじゃなく毎日の暮らしで比べてもらうんだぞ俺。高い階は朝のエレベーター待ちや START 停電 END のときの上..."
+          "time": "11/29 06:54",
+          "text": "@shunm_2501 本日豊中地区 START 停電 END により閉館だしホームページも開きませんってホームページに書いてあった"
         },
         {
-          "time": "11/29 00:50",
-          "text": "@hoaihoai69232 日本には災害が多いです。 START 停電 END すれば、電子決済は使えません。なんでもかんでも、最新のシステムにすることは危険..."
+          "time": "11/29 06:53",
+          "text": "@Tes_Oji もうそこまで来たら、あとはポチるだけです😂 うちも自宅に置いてますが、 START 停電 END しても蓄電池でネットが落ちない安心感は最高で..."
         }
       ],
       "search_url": "https://search.yahoo.co.jp/realtime/search?p=%E5%81%9C%E9%9B%BB"
@@ -789,17 +777,17 @@
     "status": "NORMAL",
     "office": "札幌管区気象台",
     "target_area": "石狩・空知・後志地方",
-    "report_time": "11/29 04:40",
+    "report_time": "11/29 10:40",
     "headline": "",
-    "text": "　北海道付近は、２９日は西高東低の気圧配置が強まるでしょう。３０日は気圧の谷の中となる見込みです。このため、３０日にかけて気圧の傾きが大きく、大気の状態が不安定となるでしょう。\n\n　石狩・空知・後志地方の２９日３時の天気は、曇りまたは雪となっています。\n\n　２９日は、曇り時々雪で所により雷を伴い、ふぶく所があるでしょう。\n\n　３０日は、曇りのち一時雨で、所により雷を伴う見込みです。\n\n　海の波の高さは、２９日は４メートルとしけ、のち３メートルでしょう。３０日は３メートルと高い見込みです。",
+    "text": "　北海道付近は、２９日は西高東低の気圧配置が強いでしょう。３０日は気圧の谷の中となる見込みです。このため、３０日にかけて気圧の傾きが大きく、大気の状態が不安定となるでしょう。\n\n　石狩・空知・後志地方の２９日９時の天気は、曇りまたは雪となっています。\n\n　２９日は、曇り一時雪で所により雷を伴い、ふぶく所があるでしょう。\n\n　３０日は、曇りのち一時雨で、所により雷を伴う見込みです。\n\n　海の波の高さは、２９日は４メートルとしけ、のち３メートルでしょう。３０日は３メートルと高い見込みです。",
     "paragraphs": [
-      "北海道付近は、２９日は西高東低の気圧配置が強まるでしょう。３０日は気圧の谷の中となる見込みです。このため、３０日にかけて気圧の傾きが大きく、大気の状態が不安定となるでしょう。",
-      "石狩・空知・後志地方の２９日３時の天気は、曇りまたは雪となっています。",
-      "２９日は、曇り時々雪で所により雷を伴い、ふぶく所があるでしょう。",
+      "北海道付近は、２９日は西高東低の気圧配置が強いでしょう。３０日は気圧の谷の中となる見込みです。このため、３０日にかけて気圧の傾きが大きく、大気の状態が不安定となるでしょう。",
+      "石狩・空知・後志地方の２９日９時の天気は、曇りまたは雪となっています。",
+      "２９日は、曇り一時雪で所により雷を伴い、ふぶく所があるでしょう。",
       "３０日は、曇りのち一時雨で、所により雷を伴う見込みです。",
       "海の波の高さは、２９日は４メートルとしけ、のち３メートルでしょう。３０日は３メートルと高い見込みです。"
     ],
-    "summary": "北海道付近は、２９日は西高東低の気圧配置が強まるでしょう。３０日は気圧の谷の中となる見込みです。このため、３０日にかけて気圧の傾きが大きく、大気の状態が不安定と...",
+    "summary": "北海道付近は、２９日は西高東低の気圧配置が強いでしょう。３０日は気圧の谷の中となる見込みです。このため、３０日にかけて気圧の傾きが大きく、大気の状態が不安定とな...",
     "url": "https://www.jma.go.jp/bosai/forecast/#area_type=class20s&area_code=016000"
   },
   "disaster_news": {
@@ -807,127 +795,127 @@
     "disaster_count": 11,
     "articles": [
       {
-        "title": "家賃の値上げ、裁判で争うにも高いハードル…鑑定費用「170万」に疑問、弁護士が「相見積もり」求める理由(弁護士ドットコムニュース)",
-        "summary": "大家から「家賃を上げたい」と言われた。提示された家賃が妥当か、裁判で争うとしたら、いくらかかるのか──。事故物件の室内はどうなっている？家賃の増額をめぐる裁判では、妥当な家賃を判断するために、裁判所が",
-        "pub_date": "11/29 09:10 JST",
-        "link": "https://news.yahoo.co.jp/articles/2a2545775e24963848ddaf44eefb67e209db732c?source=rss",
+        "title": "《AI搭載》 米国製 最新ドローンで大捜索 「巨大ヒグマ駆除作戦」現場撮！(FRIDAY)",
+        "summary": "全国でクマの出没や人身被害が相次いでいる。地方の山林だけでなく、都市部の住宅街でも目撃情報が多発し、危険グマの駆除は喫緊の課題だろう。【画像】す、すごい！…ドローンの情報はハンターのスマートフォンと共",
+        "pub_date": "11/29 15:00 JST",
+        "link": "https://news.yahoo.co.jp/articles/02d49ea1036764dcfb619e35c6fc9d1133f1d058?source=rss",
         "category": "国内・気象防災",
         "is_disaster": true
       },
       {
-        "title": "【社説】生活道路の事故　「だろう運転」根絶誓おう(西日本新聞me)",
-        "summary": "住民が日常的に利用する道幅の狭い「生活道路」に潜む危険性を、再確認する契機にしなければならない。 福岡地裁で今月、福岡県朝倉市で交通事故を起こした男の裁判があった。 中央線や中央分離帯のない生活道路で",
-        "pub_date": "11/29 09:01 JST",
-        "link": "https://news.yahoo.co.jp/articles/9e8664b0aed22221037d020a8c0bec616085545c?source=rss",
+        "title": "学校法人同志社の八田英二理事長が遺族に謝罪　辺野古転覆事故、保護者向け説明会に初出席(産経新聞)",
+        "summary": "沖縄県名護市辺野古沖で船2隻が転覆し、同志社国際高校（京都府京田辺市）2年の武石知華さん＝当時（17）＝ら2人が死亡した事故を巡り、高校を運営する学校法人同志社の八田英二理事長が28日に開かれた同校の",
+        "pub_date": "11/29 14:39 JST",
+        "link": "https://news.yahoo.co.jp/articles/ec3cd33c22223517e4bb62377361f4da27fa14e6?source=rss",
         "category": "国内・気象防災",
         "is_disaster": true
       },
       {
-        "title": "東京消防庁 首都直下地震に備え大規模訓練(ABEMA TIMES)",
-        "summary": "首都直下地震などに備えて、東京消防庁は全職員が参加する大規模訓練を行いました。 訓練は、東京で最大震度7の地震が発生した想定で、東京消防庁の全職員およそ1万8000人が参加し、都内全域で行われました。",
-        "pub_date": "11/29 09:00 JST",
-        "link": "https://news.yahoo.co.jp/articles/5e7cfa706e4bb3c3651bc3511e17d7cff75bb9fb?source=rss",
+        "title": "同志社理事長、保護者に謝罪　転覆事故、説明会へ初出席(共同通信)",
+        "summary": "沖縄県名護市辺野古沖で3月、同志社国際高（京都府京田辺市）2年武石知華さん＝当時（17）＝ら2人が亡くなった船転覆事故を巡り、高校を運営する学校法人同志社（京都市）の八田英二理事長が28日に開かれた同",
+        "pub_date": "11/29 14:23 JST",
+        "link": "https://news.yahoo.co.jp/articles/68b3959d6ec2be2ab241fc6479c5fb6a7c1acbe7?source=rss",
         "category": "国内・気象防災",
         "is_disaster": true
       },
       {
-        "title": "千葉東金道路 5台絡む事故 女性2人死亡(ABEMA TIMES)",
-        "summary": "千葉東金道路の上り線で軽自動車が横転し、後続車4台を巻き込む事故があり、女性2人が死亡しました。【映像】現場付近の様子 きのう午後7時半ごろ、千葉県の東金道路の上り線で「車が横転し、車外に出られない」",
-        "pub_date": "11/29 08:57 JST",
-        "link": "https://news.yahoo.co.jp/articles/11a11027aff91ee117e83834951a70c5d4c16eda?source=rss",
+        "title": "辺野古転覆、保護者会で同志社理事長が謝罪(共同通信)",
+        "summary": "沖縄県名護市辺野古沖で同志社国際高の女子生徒らが死亡した船転覆事故を巡り、高校を運営する学校法人同志社の八田英二理事長が28日に開かれた同校の保護者説明会に初めて出席、謝罪したことが分かった。関係者が",
+        "pub_date": "11/29 13:35 JST",
+        "link": "https://news.yahoo.co.jp/articles/b9a60263eb06649931afc7bc637e81b0ac7daaf7?source=rss",
         "category": "国内・気象防災",
         "is_disaster": true
       },
       {
-        "title": "「自分は大丈夫」って本当に大丈夫？専門家が警鐘…特殊詐欺被害を防ぐための自己防衛手段とは(TOKYO MX)",
-        "summary": "TOKYO MX（地上波9ch）の報道・情報生番組「堀潤激論サミット」（毎週金曜20:57～）。今回の放送では、サイバー犯罪に詳しい元警察庁サイバー捜査課長・棚瀬誠さんをゲストに迎え、過去最悪を記録し",
-        "pub_date": "11/29 08:30 JST",
-        "link": "https://news.yahoo.co.jp/articles/596a94d68fe1365089a4da6a502e753beb24fcb4?source=rss",
+        "title": "京王線で人身事故 運転再開(レスキューナウニュース)",
+        "summary": "南平～平山城址公園駅間で発生した人身事故の影響で、京王線は高幡不動～北野駅間の運転を見合わせていましたが、12:45頃、運転を再開しました。なお、ダイヤが乱れています。",
+        "pub_date": "11/29 12:55 JST",
+        "link": "https://news.yahoo.co.jp/articles/0860deb8751d7704747353a3f2155fe4dce415bc?source=rss",
         "category": "国内・気象防災",
         "is_disaster": true
       },
       {
-        "title": "交通事故が増える魔の時間「薄暮」に注意　人間の視覚に関わる「暗順応と蒸発現象」が関係　知って守る暮らしの新常識(産経新聞)",
-        "summary": "薄暮（はくぼ）―。あまり浸透していない言葉だが、夕暮れどきを指し、警察庁は日の入りの前後1時間と定義している。冬の訪れとともに暗くなる時間が早まり、交通事故が起きるリスクも高まる。この時間帯の事故の発",
-        "pub_date": "11/29 08:00 JST",
-        "link": "https://news.yahoo.co.jp/articles/789271132d132b53856ffadf7664b8b1685854da?source=rss",
+        "title": "辺野古沖転覆事故　同志社国際高校が乗船した生徒の保護者へ３回目の説明会　法人理事長も初出席し謝罪(ABCニュース)",
+        "summary": "沖縄県の辺野古沖で船が転覆し、同志社国際高校の女子生徒ら２人が死亡した事故で、高校は２８日、乗船した生徒らの保護者を対象に説明会を開きました。学生や一般の人を乗せた海上案内中止 辺野古転覆事故の運航団",
+        "pub_date": "11/29 12:19 JST",
+        "link": "https://news.yahoo.co.jp/articles/837c96065fd49332fb8bdfc640e8f81a9f151cda?source=rss",
         "category": "国内・気象防災",
         "is_disaster": true
       },
       {
-        "title": "首都直下地震に備え大規模訓練　東京消防庁全職員約1万8000人が参加(テレビ朝日系（ANN）)",
-        "summary": "首都直下地震などに備え、東京消防庁は全職員が参加する大規模訓練を行いました。 訓練は東京で最大震度7の地震が発生した想定で、東京消防庁の全職員約1万8000人が参加し、都内全域で行われました。 東京・",
-        "pub_date": "11/29 07:20 JST",
-        "link": "https://news.yahoo.co.jp/articles/0e527ad7738a89f6f7ff57dab48b6e180607441c?source=rss",
+        "title": "勤務時間外に一方通行を逆走…タクシー運転手の54歳女を酒気帯び運転の疑いで現行犯逮捕 軽自動車で乗用車と衝突(東海テレビ)",
+        "summary": "29日未明、岐阜市の市道で酒気帯び運転をしたとして、タクシー運転手の女が逮捕されました。 警察によりますと、29日午前1時50分ごろ、岐阜市本郷町6丁目の信号のない交差点で、東に進んでいた乗用車が右か",
+        "pub_date": "11/29 12:17 JST",
+        "link": "https://news.yahoo.co.jp/articles/0cc390ce4344ba0d201d4559a90973d25b8f9474?source=rss",
         "category": "国内・気象防災",
         "is_disaster": true
       },
       {
-        "title": "「人をいっぱいひいてしまった」現場にはエアバッグが飛び出したボロボロのプリウスが…《池袋暴走事故》12人を事故に巻き込んだ「飯塚幸三の苦悩」(文春オンライン)",
-        "summary": "「アクセルが戻らなくなって、人をいっぱい轢いてしまった。お母さんはどうなっているかわからない」 2019年4月19日、東京・池袋で乗用車を暴走させ、12人が死傷する事故を起こした飯塚幸三氏は、事故直後",
-        "pub_date": "11/29 07:12 JST",
-        "link": "https://news.yahoo.co.jp/articles/87483c5d8f92a10f48ec6246c813e3cc293fb7ce?source=rss",
+        "title": "原子力災害を想定し訓練　「核のごみ」文献調査の常陸大宮市(テレビ朝日系（ANN）)",
+        "summary": "いわゆる「核のごみ」の最終処分場の選定を巡り、文献調査が始まった茨城県の常陸大宮市で原子力災害を想定した訓練が実施されました。 常陸大宮市は、茨城県北部沖を震源とする地震により東海第二原発で事故が起き",
+        "pub_date": "11/29 12:11 JST",
+        "link": "https://news.yahoo.co.jp/articles/8dbba4498d8b838795740edf29aca21db5cff449?source=rss",
         "category": "国内・気象防災",
         "is_disaster": true
       },
       {
-        "title": "全国屈指の“イカの町”能登町小木　半解凍?!の絶品船凍イカ料理が食べられる店 【能登町と船凍イカ・後編】(FNNプライムオンライン)",
-        "summary": "2024年元日の能登半島地震から間もなく3年。被害が大きかった奥能登の観光地も徐々に復興が進んでいる。能登町小木は、全国屈指の“イカの町”。様々な要因でスルメイカの水揚げは激減しているが、それでも震災",
-        "pub_date": "11/29 07:00 JST",
-        "link": "https://news.yahoo.co.jp/articles/f1acce940a25f2a218ea3b1ce815cf256f1a0d1b?source=rss",
+        "title": "京王線で人身事故 一部運転見合わせ(レスキューナウニュース)",
+        "summary": "11:26頃、南平～平山城址公園駅間で発生した人身事故の影響で、京王線は高幡不動～北野駅間の運転を見合わせています。振替輸送を行っています。",
+        "pub_date": "11/29 11:40 JST",
+        "link": "https://news.yahoo.co.jp/articles/593db1797340b8a96f01e8fa719e6ce9c4e2cea9?source=rss",
         "category": "国内・気象防災",
         "is_disaster": true
       },
       {
-        "title": "千葉東金道路で事故　女性2人死亡　軽自動車が横転　後続車4台巻き込む(テレビ朝日系（ANN）)",
-        "summary": "千葉東金道路の上り線で軽自動車が横転して後続車4台を巻き込む事故があり、女性2人が死亡しました。 28日午後7時半ごろ、千葉県の東金道路の上り線で「車が横転し、車外に出られない」と通報がありました。",
-        "pub_date": "11/29 06:32 JST",
-        "link": "https://news.yahoo.co.jp/articles/5a1006b3b525029c4831113521eb5738f6091a45?source=rss",
+        "title": "行動前の「9秒」が詐欺から自分を守る…無料掲示板サイト創業者が推奨する、オンライン生活を安全に保つ方法（海外）(BUSINESS INSIDER JAPAN)",
+        "summary": "クレイグスリストの創業者、クレイグ・ニューマークは、ちょっとした習慣で詐欺の被害を防ぐキャンペーン「Take9」を立ち上げた。ニューマークによると、サイバーセキュリティの基本的な対策は、職場でも役立つ",
+        "pub_date": "11/29 11:10 JST",
+        "link": "https://news.yahoo.co.jp/articles/61f6138d4d5a5a32b5937413b1e6a1af015a564c?source=rss",
         "category": "国内・気象防災",
         "is_disaster": true
       },
       {
-        "title": "女性死亡事故 無免許疑い20歳逮捕",
-        "summary": "詳細情報は元記事をご確認ください。",
-        "pub_date": "11/29 08:03 JST",
-        "link": "https://news.yahoo.co.jp/pickup/6604360?source=rss",
-        "category": "主要速報",
+        "title": "ニュースのその後　“魔の三差路”の構造　レッサーパンダの「風太くん」に新伝説？(テレビ朝日系（ANN）)",
+        "summary": "地元住民が“魔の三差路”と呼んで注意して走行している道路があります。2018年には過積載のトラックが横転して3人が死亡する事故も起きました。現場を取材すると今でもカーブで大きく膨らんで走行するドライバ",
+        "pub_date": "11/29 11:00 JST",
+        "link": "https://news.yahoo.co.jp/articles/655b62751d46ce97a7a65a535dbdd18af5d9bcdb?source=rss",
+        "category": "国内・気象防災",
         "is_disaster": true
       },
       {
-        "title": "「ナラ枯れ」危険木の伐採に市がCF、ムササビ生息地の保護にも　大阪・河内長野の岩湧山(産経新聞)",
-        "summary": "ハイキングコースとして人気がある河内長野市南部の岩湧山（いわわきさん）（標高897.7メートル）で、昆虫が運ぶ病原菌による「ナラ枯れ」などで枯死する樹木が相次ぎ、倒木の危険性が高まっている。一部の登山",
-        "pub_date": "11/29 09:38 JST",
-        "link": "https://news.yahoo.co.jp/articles/a44ba0467470a06073d25fd6dd21dddd4a61f1df?source=rss",
+        "title": "12月1日の朝は冷え込むも日中は東京など20℃以上　6日以降は雨が多く寒さ戻る(日本気象協会tenki.jp)",
+        "summary": "12月1日(火)の朝は冷え込み、内陸部では最低気温が1℃から2℃くらいまで下がるでしょう。日中は気温が上がり、東京都心を含め広く20℃以上となりそうです。5日(土)まではおおむね晴れて、季節外れの暖か",
+        "pub_date": "11/29 15:51 JST",
+        "link": "https://news.yahoo.co.jp/articles/ec9c2d1e055d9baae9169d490fd2e4a8598a8f20?source=rss",
         "category": "国内・気象防災",
         "is_disaster": false
       },
       {
-        "title": "「また近大か！」“課金型ミスコン”が大炎上…4年前には公式パンフ「美女図鑑」「美男図鑑」に教職員組合が反発〈ルッキズム黒歴史〉(集英社オンライン)",
-        "summary": "11月23日に最終選考が行なわれた「ミス近畿大学2026」。課金でできるWEB投票の約9割をわずか2つのアカウントが占めていたことや、候補者による胸元を強調するようなSNS投稿が物議を醸している。近畿",
-        "pub_date": "11/29 09:30 JST",
-        "link": "https://news.yahoo.co.jp/articles/321000031fb2cb72b6e70bcffd56e27c62fe540a?source=rss",
+        "title": "不明の女子生徒とSNSで連絡か　容疑者のスマホ押収、宮城2遺体(共同通信)",
+        "summary": "宮城県七ケ宿町の山中で性別不明の2人の遺体が見つかった事件で、行方不明になっていた横浜市泉区の高校1年の女子生徒（16）に対する未成年者誘拐の疑いで逮捕された雄鹿真容疑者（33）のスマートフォンに、女",
+        "pub_date": "11/29 15:37 JST",
+        "link": "https://news.yahoo.co.jp/articles/5709ae3a94ec05c2e4feb1d98e4a9e6929316978?source=rss",
         "category": "国内・気象防災",
         "is_disaster": false
       },
       {
-        "title": "〈近畿大ミスコン・課金で炎上〉「完全にやり方がキャバクラ」わずか2アカウントで331万円分の投票、胸元を強調する写真も…「やらんほうがマシ」現役・OBからも冷ややかな声(集英社オンライン)",
-        "summary": "11月23日、「ミス近畿大学2026」の最終選考がおこなわれた。グランプリに輝いた女子学生はWEB投票で約342万ポイントを獲得したが、このポイントはお金で買うことができる。その9割近くをわずか2つの",
-        "pub_date": "11/29 09:30 JST",
-        "link": "https://news.yahoo.co.jp/articles/ea41b1f620836f7a180bf92f86bd24d677889be2?source=rss",
+        "title": "12月上旬は58年ぶりの記録的な高温か　福岡は過去最長8日連続の20℃超(ウェザーマップ)",
+        "summary": "12月上旬は、東日本と西日本、それに沖縄・奄美で記録的な高温となる見通しです。南からこの時期としては非常に暖かい空気が流れ込み、各地で季節外れの暖かさとなるでしょう。西日本を中心に最高気温が20℃以上",
+        "pub_date": "11/29 15:34 JST",
+        "link": "https://news.yahoo.co.jp/articles/ee96288631c050c9f0f774d7bb75cbc828f2fcc2?source=rss",
         "category": "国内・気象防災",
         "is_disaster": false
       },
       {
-        "title": "横浜市でサルの目撃相次ぐ　京急駅黄金町付近や住宅地で　群れから離れ移動か(テレビ朝日系（ANN）)",
-        "summary": "横浜市では23日から、サルの目撃情報が寄せられています。 28日も京急線・黄金町駅近くや、住宅や小中学校が集まる南区で目撃されています。 山間部などで群れを作るサルのうち、群れから離れた個体が市内まで",
-        "pub_date": "11/29 09:29 JST",
-        "link": "https://news.yahoo.co.jp/articles/ca5b45d2d7fecc9f733667a9145174d37bd40a65?source=rss",
+        "title": "時にはテレワークも！愛子さま流“両立術”「平日ほぼ毎日出勤」ご一家での公務は夜間に…宮内庁担当記者が明かす「仕事×公務」のリアル(ABEMA TIMES)",
+        "summary": "日本赤十字社の嘱託職員として勤務される一方で、皇族としての活動も精力的に行われている愛子さま。平日の勤務をこなしながら、国内外でのご公務を両立されるその姿勢に注目が集まっている。【映像】紺色のスーツで",
+        "pub_date": "11/29 15:21 JST",
+        "link": "https://news.yahoo.co.jp/articles/a067efa788dad211c3df51c700d0f085a0166d77?source=rss",
         "category": "国内・気象防災",
         "is_disaster": false
       }
     ],
-    "last_updated": "2026-11-29 09:51:13 JST"
+    "last_updated": "2026-11-29 15:58:23 JST"
   },
   "live_media": {
     "default_camera_id": "cam_sapporo",
@@ -948,10 +936,10 @@
         "category": "気象特番",
         "provider": "ウェザーニューズ",
         "handle": "@weathernews",
-        "video_id": "yrUdQhRIQTM",
+        "video_id": "cr3ZU8yxEHs",
         "description": "24時間365日最新の雨雲レーダー、台風進路、地震・津波・気象警報を生解説。",
-        "embed_url": "https://www.youtube.com/embed/yrUdQhRIQTM?autoplay=0&rel=0",
-        "watch_url": "https://www.youtube.com/watch?v=yrUdQhRIQTM"
+        "embed_url": "https://www.youtube.com/embed/cr3ZU8yxEHs?autoplay=0&rel=0",
+        "watch_url": "https://www.youtube.com/watch?v=cr3ZU8yxEHs"
       },
       {
         "id": "stream_tbsnews",
@@ -959,10 +947,10 @@
         "category": "全国報道",
         "provider": "TBS / JNN",
         "handle": "@tbsnewsdig",
-        "video_id": "TRn649UCEv0",
+        "video_id": "IRhonPCUINE",
         "description": "JNN28局の取材網による全国災害・事件・事故の最新ニュースを常時生配信。",
-        "embed_url": "https://www.youtube.com/embed/TRn649UCEv0?autoplay=0&rel=0",
-        "watch_url": "https://www.youtube.com/watch?v=TRn649UCEv0"
+        "embed_url": "https://www.youtube.com/embed/IRhonPCUINE?autoplay=0&rel=0",
+        "watch_url": "https://www.youtube.com/watch?v=IRhonPCUINE"
       },
       {
         "id": "stream_ntvnews",
@@ -970,10 +958,10 @@
         "category": "全国報道",
         "provider": "日本テレビ / NNN",
         "handle": "@ntv_news",
-        "video_id": "inAhut00uew",
+        "video_id": "X0MFu5XbqAE",
         "description": "日本テレビ系列の24時間ニュース生配信。緊急時は災害特番に切り替え。",
-        "embed_url": "https://www.youtube.com/embed/inAhut00uew?autoplay=0&rel=0",
-        "watch_url": "https://www.youtube.com/watch?v=inAhut00uew"
+        "embed_url": "https://www.youtube.com/embed/X0MFu5XbqAE?autoplay=0&rel=0",
+        "watch_url": "https://www.youtube.com/watch?v=X0MFu5XbqAE"
       },
       {
         "id": "stream_annnews",
@@ -981,10 +969,10 @@
         "category": "全国報道",
         "provider": "テレビ朝日 / ANN",
         "handle": "@ANNnewsCH",
-        "video_id": "j4nPTBLv5iE",
+        "video_id": "ARUsyR5Zx_8",
         "description": "テレビ朝日系列の最新ニュース生配信。台風・地震時の緊急報道に対応。",
-        "embed_url": "https://www.youtube.com/embed/j4nPTBLv5iE?autoplay=0&rel=0",
-        "watch_url": "https://www.youtube.com/watch?v=j4nPTBLv5iE"
+        "embed_url": "https://www.youtube.com/embed/ARUsyR5Zx_8?autoplay=0&rel=0",
+        "watch_url": "https://www.youtube.com/watch?v=ARUsyR5Zx_8"
       },
       {
         "id": "stream_fnnnews",
@@ -992,10 +980,10 @@
         "category": "全国報道",
         "provider": "フジテレビ / FNN",
         "handle": "@FNNnewsCH",
-        "video_id": "9IQSelLGKk0",
+        "video_id": "No43wMkEZHQ",
         "description": "フジテレビ・FNN各局による最新ニュース・大雨台風地震等の緊急特番を生配信。",
-        "embed_url": "https://www.youtube.com/embed/9IQSelLGKk0?autoplay=0&rel=0",
-        "watch_url": "https://www.youtube.com/watch?v=9IQSelLGKk0"
+        "embed_url": "https://www.youtube.com/embed/No43wMkEZHQ?autoplay=0&rel=0",
+        "watch_url": "https://www.youtube.com/watch?v=No43wMkEZHQ"
       }
     ],
     "cameras": [

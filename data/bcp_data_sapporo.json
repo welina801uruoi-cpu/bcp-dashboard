@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04 13:11:03",
+  "timestamp": "2026-12-04 18:58:54",
   "location": {
     "name": "札幌",
     "region_name": "北海道エリア",
@@ -61,12 +61,26 @@
   },
   "earthquake": {
     "status": "NORMAL",
-    "shindo": "1",
-    "time": "2026-12-04 18:32",
-    "place": "福島県沖",
-    "magnitude": "4",
+    "shindo": "2",
+    "time": "2026-12-05 01:25",
+    "place": "茨城県北部",
+    "magnitude": "3.7",
     "raw_url": "https://www.data.jma.go.jp/multi/quake/?lang=jp",
     "history": [
+      {
+        "time": "2026-12-05 01:25",
+        "place": "茨城県北部",
+        "shindo": "2",
+        "magnitude": "3.7",
+        "maxScale": 20
+      },
+      {
+        "time": "2026-12-04 22:28",
+        "place": "熊本県熊本地方",
+        "shindo": "1",
+        "magnitude": "2.8",
+        "maxScale": 10
+      },
       {
         "time": "2026-12-04 18:32",
         "place": "福島県沖",
@@ -122,20 +136,6 @@
         "shindo": "2",
         "magnitude": "3.9",
         "maxScale": 20
-      },
-      {
-        "time": "2026-12-03 04:34",
-        "place": "千葉県北東部",
-        "shindo": "2",
-        "magnitude": "3.7",
-        "maxScale": 20
-      },
-      {
-        "time": "2026-12-03 04:19",
-        "place": "千葉県北東部",
-        "shindo": "1",
-        "magnitude": "3.5",
-        "maxScale": 10
       }
     ]
   },
@@ -165,10 +165,9 @@
         "emg_warns": [],
         "warns": [],
         "notices": [
-          "なだれ注意報",
           "着雪注意報"
         ],
-        "summary": "なだれ注意報、着雪注意報",
+        "summary": "着雪注意報",
         "url": "https://typhoon.yahoo.co.jp/weather/jp/warn/1a/"
       },
       {
@@ -179,12 +178,12 @@
         "emg_warns": [],
         "warns": [],
         "notices": [
+          "強風注意報",
           "なだれ注意報",
           "雷注意報",
-          "着雪注意報",
-          "強風注意報"
+          "着雪注意報"
         ],
-        "summary": "なだれ注意報、雷注意報、着雪注意報、強風注意報",
+        "summary": "強風注意報、なだれ注意報、雷注意報、着雪注意報",
         "url": "https://typhoon.yahoo.co.jp/weather/jp/warn/1b/"
       },
       {
@@ -208,12 +207,12 @@
         "emg_warns": [],
         "warns": [],
         "notices": [
-          "雷注意報",
+          "波浪注意報",
           "着雪注意報",
-          "強風注意報",
-          "波浪注意報"
+          "雷注意報",
+          "強風注意報"
         ],
-        "summary": "雷注意報、着雪注意報、強風注意報、波浪注意報",
+        "summary": "波浪注意報、着雪注意報、雷注意報、強風注意報",
         "url": "https://typhoon.yahoo.co.jp/weather/jp/warn/1d/"
       }
     ]
@@ -386,22 +385,22 @@
     {
       "keyword": "通信障害",
       "status": "NORMAL",
-      "trend": "DOWN",
-      "trend_label": "📉 やや投稿あり (様子見)",
-      "trend_class": "yellow",
-      "summary": "直近1時間の投稿数は 6 件です。",
+      "trend": "FLAT",
+      "trend_label": "➡️ 平常",
+      "trend_class": "green",
+      "summary": "直近1時間の投稿数は 2 件です。突発的な急増はありません。",
       "recent_posts": [
         {
-          "time": "12/04 12:54",
-          "text": "前番の人 START 通信障害 END かなぁ ↓ 俺のツモ番来ないなぁ… ↓ (急に時間切れで手持ち牌切られる) ↓ えっ？俺のドラ…俺のテンパイ消された… ..."
+          "time": "12/04 18:20",
+          "text": "メルティナイトのdmがきてないのはきっと START 通信障害 END で明日の朝にはきてるんだろうな"
         },
         {
-          "time": "12/04 12:48",
-          "text": "今年なるみやさんの曲しか聴いてないΣ(ﾟдﾟ；) ちなみに一番好きなのは START 通信障害 END です #ねむりの城 https://t.co/5ZnYz..."
+          "time": "12/04 18:08",
+          "text": "深夜のR.E.P.O. 遊びに来て頂いたみなさん、見守って頂いたみなさん、 ありがとうございました。 OBSのトラブルで遅くなったうえ、 SteamVCの ST..."
         },
         {
-          "time": "12/04 12:43",
-          "text": "突然Wi-Fiがつながらなくなったとき、すぐに初期化するのは待ってください。 まず START 通信障害 END の情報を確認し、ONUとルーターのランプ、ケー..."
+          "time": "12/04 17:41",
+          "text": "au START 通信障害 END かなんか知らんけど、ネット繋がりにくくてイライラする！！💢"
         }
       ],
       "search_url": "https://search.yahoo.co.jp/realtime/search?p=%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3"
@@ -431,23 +430,23 @@
     },
     {
       "keyword": "停電",
-      "status": "ALERT",
-      "trend": "UP",
-      "trend_label": "📈 上昇傾向 (投稿急増・要警戒)",
-      "trend_class": "red",
-      "summary": "直近1時間で 37 件の関連投稿を検知。突発的な急増（スパイク）が発生しています。",
+      "status": "NORMAL",
+      "trend": "DOWN",
+      "trend_label": "📉 やや投稿あり (様子見)",
+      "trend_class": "yellow",
+      "summary": "直近1時間の投稿数は 8 件です。",
       "recent_posts": [
         {
-          "time": "12/04 13:07",
-          "text": "とりあえず11月は大規模 START 停電 END が起きなくて良かった。インフラ系は絶対に起きるな。アザラシさんとの約束な。"
+          "time": "12/04 18:50",
+          "text": "今思うと前の三連休で2泊3日キャンプ中止して山梨でキャンプしてマジで正解だったな 木崎湖キャンプ強行してたら木崎湖周辺大雪かつ START 停電 END で遭難..."
         },
         {
-          "time": "12/04 13:07",
-          "text": "@pillowsunflwr 私も来ていいやつかな！？😆 ペンライトブラシ・・・！！良いと思う(ﾆﾔﾘ) START 停電 END した時にも髪梳かせるよ🥰🥰(..."
+          "time": "12/04 18:44",
+          "text": "ホテルが START 停電 END してて入れなくなっちゃったからスタバで時間つぶしてたけど19:30でしまってしもた。京都とかと一緒で観光地の店は閉まるの早い..."
         },
         {
-          "time": "12/04 13:07",
-          "text": "工業詰まって投げ出すくらいなら動画頼ったって良いんじゃ…ということでお勧めの動画です。動線もわかりやすい最高の動画 【エンフィ】0から組み立てる武陵1.7工業 ..."
+          "time": "12/04 18:37",
+          "text": "災害時、静かに効いてくるのが「寒さ」です。 特に START 停電 END すると、暖房が使えません。 アルミシート1枚あるだけで、体温の保たれ方が全然違います..."
         }
       ],
       "search_url": "https://search.yahoo.co.jp/realtime/search?p=%E5%81%9C%E9%9B%BB"
@@ -477,9 +476,9 @@
     }
   ],
   "sns_heatmap": {
-    "total_mentions": 0,
-    "top_region": "全国平穏",
-    "top_count": 0,
+    "total_mentions": 2,
+    "top_region": "中部・東海",
+    "top_count": 1,
     "regions": [
       {
         "id": "hokkaido",
@@ -526,12 +525,20 @@
         "lat": 35.1815,
         "lon": 136.9066,
         "zoom": 8,
-        "count": 0,
+        "count": 1,
         "level": "NORMAL",
         "color": "#10b981",
         "status_label": "平常・平穏",
-        "detected_words": [],
-        "sample_posts": []
+        "detected_words": [
+          "山梨"
+        ],
+        "sample_posts": [
+          {
+            "keyword": "停電",
+            "time": "12/04 18:50",
+            "text": "今思うと前の三連休で2泊3日キャンプ中止して山梨でキャンプしてマジで正解だったな 木崎湖キャンプ強行してたら木崎湖周辺大雪かつ START 停電 END で遭難..."
+          }
+        ]
       },
       {
         "id": "hokuriku",
@@ -552,12 +559,20 @@
         "lat": 34.6937,
         "lon": 135.5023,
         "zoom": 8,
-        "count": 0,
+        "count": 1,
         "level": "NORMAL",
         "color": "#10b981",
         "status_label": "平常・平穏",
-        "detected_words": [],
-        "sample_posts": []
+        "detected_words": [
+          "京都"
+        ],
+        "sample_posts": [
+          {
+            "keyword": "停電",
+            "time": "12/04 18:44",
+            "text": "ホテルが START 停電 END してて入れなくなっちゃったからスタバで時間つぶしてたけど19:30でしまってしもた。京都とかと一緒で観光地の店は閉まるの早い..."
+          }
+        ]
       },
       {
         "id": "chugoku",
@@ -614,6 +629,48 @@
     ],
     "ranking": [
       {
+        "id": "chubu",
+        "name": "中部・東海",
+        "lat": 35.1815,
+        "lon": 136.9066,
+        "zoom": 8,
+        "count": 1,
+        "level": "NORMAL",
+        "color": "#10b981",
+        "status_label": "平常・平穏",
+        "detected_words": [
+          "山梨"
+        ],
+        "sample_posts": [
+          {
+            "keyword": "停電",
+            "time": "12/04 18:50",
+            "text": "今思うと前の三連休で2泊3日キャンプ中止して山梨でキャンプしてマジで正解だったな 木崎湖キャンプ強行してたら木崎湖周辺大雪かつ START 停電 END で遭難..."
+          }
+        ]
+      },
+      {
+        "id": "kansai",
+        "name": "近畿・関西",
+        "lat": 34.6937,
+        "lon": 135.5023,
+        "zoom": 8,
+        "count": 1,
+        "level": "NORMAL",
+        "color": "#10b981",
+        "status_label": "平常・平穏",
+        "detected_words": [
+          "京都"
+        ],
+        "sample_posts": [
+          {
+            "keyword": "停電",
+            "time": "12/04 18:44",
+            "text": "ホテルが START 停電 END してて入れなくなっちゃったからスタバで時間つぶしてたけど19:30でしまってしもた。京都とかと一緒で観光地の店は閉まるの早い..."
+          }
+        ]
+      },
+      {
         "id": "hokkaido",
         "name": "北海道",
         "lat": 43.0642,
@@ -653,36 +710,10 @@
         "sample_posts": []
       },
       {
-        "id": "chubu",
-        "name": "中部・東海",
-        "lat": 35.1815,
-        "lon": 136.9066,
-        "zoom": 8,
-        "count": 0,
-        "level": "NORMAL",
-        "color": "#10b981",
-        "status_label": "平常・平穏",
-        "detected_words": [],
-        "sample_posts": []
-      },
-      {
         "id": "hokuriku",
         "name": "北陸",
         "lat": 36.5613,
         "lon": 136.6562,
-        "zoom": 8,
-        "count": 0,
-        "level": "NORMAL",
-        "color": "#10b981",
-        "status_label": "平常・平穏",
-        "detected_words": [],
-        "sample_posts": []
-      },
-      {
-        "id": "kansai",
-        "name": "近畿・関西",
-        "lat": 34.6937,
-        "lon": 135.5023,
         "zoom": 8,
         "count": 0,
         "level": "NORMAL",
@@ -764,8 +795,56 @@
   },
   "disaster_news": {
     "count": 15,
-    "disaster_count": 3,
+    "disaster_count": 9,
     "articles": [
+      {
+        "title": "内水氾濫、適切な避難を提示へ　被害抑制に向け政府対応案(共同通信)",
+        "summary": "8月の千葉豪雨や9月の東海地方の大雨を踏まえ、政府が検討している内水氾濫の被害抑制に向けた総合的な対応案が4日、判明した。住民らの居場所や浸水状況に応じた適切な避難方法を2027年度中に自治体へ提示し",
+        "pub_date": "12/05 02:00 JST",
+        "link": "https://news.yahoo.co.jp/articles/87b0f84b6dae5b15e2a7d5a0af9d4f3270e3d65d?source=rss",
+        "category": "国内・気象防災",
+        "is_disaster": true
+      },
+      {
+        "title": "線状降水帯の的中率が目標下回り発表基準見直しも(テレビ朝日系（ANN）)",
+        "summary": "大雨をもたらす線状降水帯の発生を見込んだ際に気象庁が半日前に発表する予測の的中率は12％ほどで、3年連続で目標を下回ったことが分かりました。 気象庁は線状降水帯の発生予測について、今年は先月27日まで",
+        "pub_date": "12/04 23:50 JST",
+        "link": "https://news.yahoo.co.jp/articles/19ad20d6d21b2ee4118656153a70f911804f680e?source=rss",
+        "category": "国内・気象防災",
+        "is_disaster": true
+      },
+      {
+        "title": "東京ドームシティ女性死亡事故　容疑者不詳のまま業務上過失致死の疑い　書類送検(テレビ朝日系（ANN）)",
+        "summary": "東京・文京区の「東京ドームシティ」でアトラクションの点検作業を行っていた女性社員が体を挟まれて死亡した事故で、警視庁は容疑者不詳のまま業務上過失致死の疑いで書類送検しました。 今年4月、「東京ドームシ",
+        "pub_date": "12/04 23:46 JST",
+        "link": "https://news.yahoo.co.jp/articles/71d4145a64e7206871a2ee79a8af1d0252675eb9?source=rss",
+        "category": "国内・気象防災",
+        "is_disaster": true
+      },
+      {
+        "title": "男性はねて死亡させ逃走、容疑でトラック運転手を逮捕　「何かに乗り上げた」と自ら通報(産経新聞)",
+        "summary": "東京都江戸川区の環七通りの交差点を自転車で横断中の男性がはねられて死亡した事故で、警視庁小松川署は4日、自動車運転処罰法違反（過失運転致死）と道路交通法違反（ひき逃げ）の疑いで、千葉県鎌ケ谷市東道野辺",
+        "pub_date": "12/04 23:42 JST",
+        "link": "https://news.yahoo.co.jp/articles/637e2e2bf4e061153fc7e3c776d68acdc9169026?source=rss",
+        "category": "国内・気象防災",
+        "is_disaster": true
+      },
+      {
+        "title": "隠されていた？被害者の所持品　借金で給料差し押さえ…妻の遺体遺棄容疑で逮捕(テレビ朝日系（ANN）)",
+        "summary": "三重県いなべ市で、妻の貴子さん（当時51）の遺体を遺棄したとして逮捕された片山明宏容疑者（55）は、4日、送検されました。【画像】隠されていた?被害者の所持品 借金で給料差し押さえ…妻の遺体遺棄容疑で",
+        "pub_date": "12/04 23:33 JST",
+        "link": "https://news.yahoo.co.jp/articles/23b3a40569c03ce8bb9d11b2ef2df7466773b314?source=rss",
+        "category": "国内・気象防災",
+        "is_disaster": true
+      },
+      {
+        "title": "「古い建物が多く…」激しい火の手　長屋1棟全焼か…大阪・藤井寺市で火災(テレビ朝日系（ANN）)",
+        "summary": "大阪府藤井寺市の住宅密集地で、大規模な火災が発生しました。「家が燃えている」「煙がたくさん上がっている」といった通報が、警察や消防に相次いだのは4日午後4時15分ごろのことでした。【画像】「古い建物が",
+        "pub_date": "12/04 23:15 JST",
+        "link": "https://news.yahoo.co.jp/articles/c0131e896ebbed614c8691b5c5d6faa5848c1453?source=rss",
+        "category": "国内・気象防災",
+        "is_disaster": true
+      },
       {
         "title": "【警報級大雨のおそれも】気象庁の週間予報（5日〜11日）8日ごろにかけて東⽇本と⻄⽇本では前線の活動の程度などによっては警報級の⼤⾬となるおそれ...9日（水）にかけての雨風シミュレーション(RSK山陽放送)",
         "summary": "■警報級大雨のおそれ気象庁がきょう（4日）発表した週間天気予報によりますと（5日〜11日）北⽇本は、曇りや⾬または雪の降る⽇が多く、東⽇本と⻄⽇本は、曇りや⾬の降る⽇が多いでしょう。沖縄・奄美は、7⽇",
@@ -791,103 +870,55 @@
         "is_disaster": true
       },
       {
-        "title": "SNSで知り合い犯行…16歳少女に1万5千円渡して車内でみだらな行為した疑い 県立高校の39歳教師を再逮捕(東海テレビ)",
-        "summary": "当時16歳の少女に現金1万5000円を渡して車の中でみだらな行為をしたとして、三重県の高校教師の男が、愛知県警に再逮捕されました。【動画を見る】“14歳女子中学生”のSNSアカウント作り検証 犯罪者は",
-        "pub_date": "12/04 22:03 JST",
-        "link": "https://news.yahoo.co.jp/articles/8d0db0976e5a72603e45eba7f0f0fbafd622f746?source=rss",
+        "title": "事務局が関与認める　高額な海外視察費を隠すため“公文書偽造”か　福岡県議会(テレビ朝日系（ANN）)",
+        "summary": "福岡県議会の事務局が緊急会見を開く事態となりました。議員の海外視察をめぐり、虚偽の公文書を作成していた疑いが浮上したためです。1泊10万円以上するハワイのホテル代などを隠すためだったとみられています。",
+        "pub_date": "12/05 01:15 JST",
+        "link": "https://news.yahoo.co.jp/articles/e5dc96b9c0ff5ffed9b55312bd2cc41fc479ec43?source=rss",
         "category": "国内・気象防災",
         "is_disaster": false
       },
       {
-        "title": "建設労働者の退職金、技能分上乗せへ(共同通信)",
-        "summary": "厚生労働省は、建設現場で働く労働者の退職金に、技能や就業経験に応じた額を上乗せできる仕組みを導入する方針を固めた。建設業界側が人材確保のために制度改善を求めていた。関係者が4日、明らかにした。",
-        "pub_date": "12/04 21:50 JST",
-        "link": "https://news.yahoo.co.jp/articles/7468e13ff710496027a28fdf1de23fc43ce2a9ba?source=rss",
+        "title": "妻の財布や鍵が隠された状態で見つかる 夫を死体遺棄容疑で逮捕・送検 三重・いなべ市(CBCテレビ)",
+        "summary": "三重県いなべ市で妻の遺体をセメント製造工場に遺棄したとして男（55）が逮捕された事件で、妻の財布などが隠された状態で見つかっていたことが新たに分かりました。【写真を見る】妻の財布や鍵が隠された状態で見",
+        "pub_date": "12/05 01:03 JST",
+        "link": "https://news.yahoo.co.jp/articles/98ab25b69d49f530a030483c7dfccc853723191c?source=rss",
         "category": "国内・気象防災",
         "is_disaster": false
       },
       {
-        "title": "統一地方選の前哨戦・茨城県議選が告示、44議席を81人が争う　党派別立候補者数一覧(産経新聞)",
-        "summary": "任期満了に伴う茨城県議選は4日告示され、定数62に対し99人が立候補を届け出た。32選挙区のうち10選挙区で計18人の無投票当選が決まり、選挙戦となった22選挙区では9日間の舌戦が始まった。立候補を届",
-        "pub_date": "12/04 21:39 JST",
-        "link": "https://news.yahoo.co.jp/articles/68f8db2b16e8a4b233ef475f5a5be947b91afad8?source=rss",
+        "title": "ロシア艦艇が尖閣付近航行　ヘリ離陸も、防衛省公表(共同通信)",
+        "summary": "防衛省統合幕僚監部は4日、ロシア海軍のフリゲート艦1隻が同日午前、沖縄県・尖閣諸島の久場島と大正島の間の接続水域を航行したのを確認したと発表した。同艦から離陸したヘリコプターの飛行も確認した。航空自衛",
+        "pub_date": "12/04 23:47 JST",
+        "link": "https://news.yahoo.co.jp/articles/7aac3ae4a96e1610b7cec782e3ce074d74d45fd4?source=rss",
         "category": "国内・気象防災",
         "is_disaster": false
       },
       {
-        "title": "奈良・橿原の曽我遺跡の土壌洗浄、委託業者が927袋分を処理せず放置「完了」と虚偽報告(産経新聞)",
-        "summary": "奈良県は4日、県立橿原考古学研究所（橿考研）が昨年度に民間業者へ委託した曽我遺跡（橿原市）の土壌洗浄業務で、契約した土囊（どのう）5000袋のうち927袋が放置されていたと発表した。受託業者は洗浄が完",
-        "pub_date": "12/04 21:16 JST",
-        "link": "https://news.yahoo.co.jp/articles/93a1ce70a4c98897800ae7e89326ce585124c0e6?source=rss",
+        "title": "免許証流用広島県警も、住所変更時にコピー(共同通信)",
+        "summary": "各地の警察で失効した旧運転免許証が不正流用されていた問題で、広島県警でも免許証の住所変更時に取得したコピーを不適切に流用していた可能性があることが4日、県警関係者への取材で分かった。",
+        "pub_date": "12/04 23:25 JST",
+        "link": "https://news.yahoo.co.jp/articles/d386810b17e7235af627f7df7b9d9b699a75848a?source=rss",
         "category": "国内・気象防災",
         "is_disaster": false
       },
       {
-        "title": "犯行後に妻の所持品隠したか…妻の遺体を遺棄したとして逮捕の55歳夫 自宅から財布等が袋に入った不自然な状態で見つかる(東海テレビ)",
-        "summary": "三重県いなべ市で、妻の遺体を遺棄したとして55歳の夫が逮捕された事件で、夫が犯行後に、妻の財布などを隠していたとみられることが新たに分かりました。 いなべ市藤原町の無職・片山明宏容疑者(55)は去年1",
-        "pub_date": "12/04 21:13 JST",
-        "link": "https://news.yahoo.co.jp/articles/0d1b4820146a3f8d71d156085cba1be4abd4fae0?source=rss",
+        "title": "ロシア艦艇が尖閣諸島周辺に、ヘリ飛行も(共同通信)",
+        "summary": "防衛省は4日、ロシア海軍の艦艇1隻が同日午前、沖縄県・尖閣諸島周辺の接続水域を航行したのを確認したと発表した。同艦から離陸したヘリコプターの飛行も確認した。航空自衛隊の戦闘機がスクランブルして対応した",
+        "pub_date": "12/04 23:24 JST",
+        "link": "https://news.yahoo.co.jp/articles/f0dd525c137d9070eb49aa6a5b1451aa985c6d3e?source=rss",
         "category": "国内・気象防災",
         "is_disaster": false
       },
       {
-        "title": "文科相、企業名公表を拒否　「訴訟リスク」理由に(共同通信)",
-        "summary": "与野党は4日、消費税減税関連法案を審議する参院特別委員会の理事会で、関芳弘文部科学相の政治資金パーティー問題を巡り協議した。野党は関氏のパーティーに出席した企業名の公表を求めたが、与党は関氏から「訴訟",
-        "pub_date": "12/04 21:05 JST",
-        "link": "https://news.yahoo.co.jp/articles/04d67f885bac019e319080ceac2708006f755482?source=rss",
-        "category": "国内・気象防災",
-        "is_disaster": false
-      },
-      {
-        "title": "失効した免許証を捜査に利用　大阪、兵庫、京都の府県警でも発覚(ABCニュース)",
-        "summary": "神奈川県警が失効した運転免許証を返却せずに捜査に利用していた事案で、神奈川以外に大阪府警や兵庫県警などの１０府県でも同様の運用が行われていたことが分かりました。父親「暴力がしつけの範疇超えていた」 大",
-        "pub_date": "12/04 21:04 JST",
-        "link": "https://news.yahoo.co.jp/articles/15ca18256b2271b1b7e955de25f19ddddb195ab7?source=rss",
-        "category": "国内・気象防災",
-        "is_disaster": false
-      },
-      {
-        "title": "【お得な買い物術】2026年の食料品の値上げは2万368品目_年末年始はさらに高騰の見込み―カニや肉は12月半ばから値上がり傾向 冷凍できるものはその前に購入 年内最後の年金支給日も狙い目(FNNプライムオンライン)",
-        "summary": "早いもので、もう12月。物価高に翻弄された2026年、年末年始にかけてさらに食材の高騰が見込まれる。お正月に向け、少しでもお得にやりくりするにはどうしたらいいのか。「年末にかけて、どんどん高くなるのか",
-        "pub_date": "12/04 21:01 JST",
-        "link": "https://news.yahoo.co.jp/articles/e02c4beb7440c0045447007751d7a83f7eb0c75a?source=rss",
-        "category": "国内・気象防災",
-        "is_disaster": false
-      },
-      {
-        "title": "こたけ正義感、1万2000席が即完売の単独ライブ「弁論」走りきる(弁護士ドットコムニュース)",
-        "summary": "弁護士で芸人のこたけ正義感氏が12月4日、スタンダップコメディ「弁論2026」千秋楽を迎え、東京ガーデンシアターで記者会見をおこなった。2年半前から始まった「弁論」は5回目。今年は芸人の単独公演として",
-        "pub_date": "12/04 21:00 JST",
-        "link": "https://news.yahoo.co.jp/articles/3d5739a43b5bb7558d13544de5691e5120e04031?source=rss",
-        "category": "国内・気象防災",
-        "is_disaster": false
-      },
-      {
-        "title": "発掘調査で虚偽の作業報告　大阪の業者、奈良の遺跡で(共同通信)",
-        "summary": "奈良県は4日、県立橿原考古学研究所（橿考研）の発掘調査で、土から遺物を取り出す作業を委託した民間業者が未完了の作業を完了したと虚偽報告していたと発表した。昨年10月から今年3月末までの契約で業者は受託",
-        "pub_date": "12/04 20:53 JST",
-        "link": "https://news.yahoo.co.jp/articles/943c579353db077930749b42ad20786e78af7525?source=rss",
-        "category": "国内・気象防災",
-        "is_disaster": false
-      },
-      {
-        "title": "住民投票と統一選は同日実施回避　大阪市議会が陳情を採択(共同通信)",
-        "summary": "大阪市議会財政総務委員会は4日、政令市の大阪市を特別区に再編する「大阪都構想」の住民投票を統一地方選と同日にしないよう求める陳情書を賛成多数で採択した。都構想に反対する自民、公明両党の会派などが賛成し",
-        "pub_date": "12/04 20:48 JST",
-        "link": "https://news.yahoo.co.jp/articles/dbc79dea5f80450611578ae61393662d255f9b57?source=rss",
-        "category": "国内・気象防災",
-        "is_disaster": false
-      },
-      {
-        "title": "製造器具に由来する“金属異物”が混入か 牛肉を自主回収 鳥取県食肉センター(ABEMA TIMES)",
-        "summary": "鳥取県大山町にある鳥取県食肉センターは、金属異物が混入したおそれがあるとして、対象の牛肉を自主回収すると発表しました。【映像】牛肉に金属異物の混入疑いで自主回収「この度、弊社で受託処理した牛枝肉の一部",
-        "pub_date": "12/04 20:36 JST",
-        "link": "https://news.yahoo.co.jp/articles/5589a4f96da2747d3dc55f028e20eedef45fa972?source=rss",
+        "title": "大阪都構想と統一選、同日実施の回避求める陳情採択　大阪市議会委員会で元維新議員が賛成(産経新聞)",
+        "summary": "大阪市議会は4日の財政総務委員会で、大阪市を廃止して複数の特別区に再編する「大阪都構想」の住民投票の実施時期を巡る質疑を行った。大阪維新の会が目指す「来春の統一地方選との同日実施」はしないよう求める市",
+        "pub_date": "12/04 22:39 JST",
+        "link": "https://news.yahoo.co.jp/articles/184d78e893677ab9542645a2de96238d98de6c88?source=rss",
         "category": "国内・気象防災",
         "is_disaster": false
       }
     ],
-    "last_updated": "2026-12-04 22:10:12 JST"
+    "last_updated": "2026-12-05 03:58:39 JST"
   },
   "live_media": {
     "default_camera_id": "cam_sapporo",
@@ -908,10 +939,10 @@
         "category": "気象特番",
         "provider": "ウェザーニューズ",
         "handle": "@weathernews",
-        "video_id": "6J-I1Qr7TnM",
+        "video_id": "n0MN3XNx98Y",
         "description": "24時間365日最新の雨雲レーダー、台風進路、地震・津波・気象警報を生解説。",
-        "embed_url": "https://www.youtube.com/embed/6J-I1Qr7TnM?autoplay=0&rel=0",
-        "watch_url": "https://www.youtube.com/watch?v=6J-I1Qr7TnM"
+        "embed_url": "https://www.youtube.com/embed/n0MN3XNx98Y?autoplay=0&rel=0",
+        "watch_url": "https://www.youtube.com/watch?v=n0MN3XNx98Y"
       },
       {
         "id": "stream_tbsnews",
@@ -930,10 +961,10 @@
         "category": "全国報道",
         "provider": "日本テレビ / NNN",
         "handle": "@ntv_news",
-        "video_id": "HgRtU5MP4jc",
+        "video_id": "8eZ4AdSqC8M",
         "description": "日本テレビ系列の24時間ニュース生配信。緊急時は災害特番に切り替え。",
-        "embed_url": "https://www.youtube.com/embed/HgRtU5MP4jc?autoplay=0&rel=0",
-        "watch_url": "https://www.youtube.com/watch?v=HgRtU5MP4jc"
+        "embed_url": "https://www.youtube.com/embed/8eZ4AdSqC8M?autoplay=0&rel=0",
+        "watch_url": "https://www.youtube.com/watch?v=8eZ4AdSqC8M"
       },
       {
         "id": "stream_annnews",
@@ -941,10 +972,10 @@
         "category": "全国報道",
         "provider": "テレビ朝日 / ANN",
         "handle": "@ANNnewsCH",
-        "video_id": "K4UTP2PiAcI",
+        "video_id": "7OA6ewfETD8",
         "description": "テレビ朝日系列の最新ニュース生配信。台風・地震時の緊急報道に対応。",
-        "embed_url": "https://www.youtube.com/embed/K4UTP2PiAcI?autoplay=0&rel=0",
-        "watch_url": "https://www.youtube.com/watch?v=K4UTP2PiAcI"
+        "embed_url": "https://www.youtube.com/embed/7OA6ewfETD8?autoplay=0&rel=0",
+        "watch_url": "https://www.youtube.com/watch?v=7OA6ewfETD8"
       },
       {
         "id": "stream_fnnnews",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04 02:01:29",
+  "timestamp": "2026-12-04 07:07:17",
   "location": {
     "name": "名古屋",
     "region_name": "東海・信越エリア",
@@ -84,11 +84,18 @@
   "earthquake": {
     "status": "NORMAL",
     "shindo": "1",
-    "time": "2026-12-04 04:51",
-    "place": "東京都多摩東部",
-    "magnitude": "3.9",
+    "time": "2026-12-04 14:57",
+    "place": "沖縄本島近海",
+    "magnitude": "3.6",
     "raw_url": "https://www.data.jma.go.jp/multi/quake/?lang=jp",
     "history": [
+      {
+        "time": "2026-12-04 14:57",
+        "place": "沖縄本島近海",
+        "shindo": "1",
+        "magnitude": "3.6",
+        "maxScale": 10
+      },
       {
         "time": "2026-12-04 04:51",
         "place": "東京都多摩東部",
@@ -151,13 +158,6 @@
         "shindo": "1",
         "magnitude": "2.6",
         "maxScale": 10
-      },
-      {
-        "time": "2026-12-02 03:06",
-        "place": "青森県東方沖",
-        "shindo": "1",
-        "magnitude": "3.5",
-        "maxScale": 10
       }
     ]
   },
@@ -173,10 +173,10 @@
   },
   "weather": {
     "status": "NOTICE",
-    "summary": "【注意報発表: 1地域】新潟（警報なし）",
+    "summary": "【注意報発表: 3地域】新潟、岐阜、静岡（警報なし）",
     "url": "https://typhoon.yahoo.co.jp/weather/jp/warn/",
     "alert_count": 0,
-    "notice_count": 1,
+    "notice_count": 3,
     "total_prefs": 6,
     "pref_details": [
       {
@@ -207,22 +207,26 @@
         "code": "21",
         "name": "岐阜県",
         "short_name": "岐阜",
-        "status": "NORMAL",
+        "status": "NOTICE",
         "emg_warns": [],
         "warns": [],
-        "notices": [],
-        "summary": "発表なし",
+        "notices": [
+          "霜注意報"
+        ],
+        "summary": "霜注意報",
         "url": "https://typhoon.yahoo.co.jp/weather/jp/warn/21/"
       },
       {
         "code": "22",
         "name": "静岡県",
         "short_name": "静岡",
-        "status": "NORMAL",
+        "status": "NOTICE",
         "emg_warns": [],
         "warns": [],
-        "notices": [],
-        "summary": "発表なし",
+        "notices": [
+          "強風注意報"
+        ],
+        "summary": "強風注意報",
         "url": "https://typhoon.yahoo.co.jp/weather/jp/warn/22/"
       },
       {
@@ -293,18 +297,6 @@
     "power_msg": "中部電力PG / 東北電力NW: 【停電発生中】長野県・岐阜県で停電情報を検知",
     "power_outages": [
       {
-        "pref": "北海道",
-        "region": "北海道",
-        "url": "https://typhoon.yahoo.co.jp/weather/poweroutage/01/",
-        "level": "poweroutageLevel1"
-      },
-      {
-        "pref": "岩手県",
-        "region": "東北",
-        "url": "https://typhoon.yahoo.co.jp/weather/poweroutage/03/",
-        "level": "poweroutageLevel1"
-      },
-      {
         "pref": "千葉県",
         "region": "関東",
         "url": "https://typhoon.yahoo.co.jp/weather/poweroutage/12/",
@@ -320,6 +312,12 @@
         "pref": "岐阜県",
         "region": "東海",
         "url": "https://typhoon.yahoo.co.jp/weather/poweroutage/21/",
+        "level": "poweroutageLevel1"
+      },
+      {
+        "pref": "滋賀県",
+        "region": "近畿",
+        "url": "https://typhoon.yahoo.co.jp/weather/poweroutage/25/",
         "level": "poweroutageLevel1"
       }
     ],
@@ -429,22 +427,22 @@
     {
       "keyword": "通信障害",
       "status": "NORMAL",
-      "trend": "DOWN",
-      "trend_label": "📉 やや投稿あり (様子見)",
-      "trend_class": "yellow",
-      "summary": "直近1時間の投稿数は 7 件です。",
+      "trend": "FLAT",
+      "trend_label": "➡️ 平常",
+      "trend_class": "green",
+      "summary": "直近1時間の投稿数は 1 件です。突発的な急増はありません。",
       "recent_posts": [
         {
-          "time": "12/04 01:54",
-          "text": "おはようございます 眼鏡人店は昨日から START 通信障害 END が起きています 現在電話もネットも繋がりません お客様にはご迷惑をお掛けしますが 現在調査..."
+          "time": "12/04 06:22",
+          "text": "docomoの回線は通話繋がってもすぐ途切れるしお話になりませんうんちです 場所が局所的でも繋がらんのは START 通信障害 END ってことだよなぁ、ホント..."
         },
         {
-          "time": "12/04 01:53",
-          "text": "【ワイモバイルがつながらない時📱】 ①機内モードON→OFF ②端末を再起動 ③ START 通信障害 END 情報を確認 電波が立っていても通信できない場合が..."
+          "time": "12/04 05:53",
+          "text": "J:COM START 通信障害 END 今もまた、プツプツ通信が途切れる症状 やっぱりJ:COMはゴミから 匂いがして迷惑な生ゴミの様な通信環境 あるだけで不..."
         },
         {
-          "time": "12/04 01:52",
-          "text": "【楽天モバイル障害情報⚠️】 12月3日21:20時点で、楽メールが利用しづらい状況と公式発表。 メールが使えない方は、端末の故障と決めつけず公式情報を確認しま..."
+          "time": "12/04 05:34",
+          "text": "本日、大阪の映画館で観る予定のホラー映画のチケットが購入できたか不明なので、とりあえず梅田には行く🙂 START 通信障害 END 、復旧してないよね🫨"
         }
       ],
       "search_url": "https://search.yahoo.co.jp/realtime/search?p=%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3"
@@ -458,16 +456,16 @@
       "summary": "直近1時間の投稿数は 0 件です。突発的な急増はありません。",
       "recent_posts": [
         {
+          "time": "12/04 05:19",
+          "text": "SSH越しにプロセス名を指定してpkill -fと打ったら、自分のリモートシェル自身にマッチしてセッションが自殺した。終了コード255、無言で落ちるから STA..."
+        },
+        {
           "time": "12/03 16:10",
           "text": "Wi-Fiのネット START 回線障害 END 起こるとうちってpcもiPadも使えなくてゲームできない配信見れない状況になって詰み。テレビもないしまじで掃除..."
         },
         {
           "time": "12/03 11:10",
           "text": "毎日のように1時間以上も START 回線障害 END が起きるJCOMやばすぎる"
-        },
-        {
-          "time": "12/03 10:23",
-          "text": "またJCOM回線が落ちてる ここのところ毎日 START 回線障害 END 起きてて酷すぎます🐣💢"
         }
       ],
       "search_url": "https://search.yahoo.co.jp/realtime/search?p=%E5%9B%9E%E7%B7%9A%E9%9A%9C%E5%AE%B3"
@@ -478,19 +476,19 @@
       "trend": "UP",
       "trend_label": "📈 上昇傾向 (投稿急増・要警戒)",
       "trend_class": "red",
-      "summary": "直近1時間で 28 件の関連投稿を検知。突発的な急増（スパイク）が発生しています。",
+      "summary": "直近1時間で 26 件の関連投稿を検知。突発的な急増（スパイク）が発生しています。",
       "recent_posts": [
         {
-          "time": "12/04 02:00",
-          "text": "防災用品の中に、現金を入れていますか？ 災害で START 停電 END すると、キャッシュレス決済やATMが使えなくなることがあります。 そんなとき、飲み物を..."
+          "time": "12/04 07:04",
+          "text": "やっぱ、 START 停電 END するような店怪しい… リーチもないし最悪😖💦💨#エクス・アリーナ柏 https://t.co/Qgkg4e4akh"
         },
         {
-          "time": "12/04 01:59",
-          "text": "今朝の新作は、ちょっと不穏な3か所です🏚️ ・廃ホテルのロビー（非常灯／異変あり） ・工場の内部（ START 停電 END あり） ・市民プール 明かりが落ち..."
+          "time": "12/04 07:04",
+          "text": "MukashiGames 第5作、 START 停電 END した団地に明かりを戻す配線パズル×ミステリー「団地でんき探偵」を App Store で配信開始 ..."
         },
         {
-          "time": "12/04 01:58",
-          "text": "備蓄をしましょう📣 飲料水や食品を備蓄しておくことで、数日間は自宅で過ごせる安心につながり、混乱も避けやすくなります😊👍 START 停電 END や物流の停止..."
+          "time": "12/04 07:02",
+          "text": "もう2度と使わないだろうに残しちゃったUOあった気がするんだけどどうだろ START 停電 END した時に使っちゃったかな"
         }
       ],
       "search_url": "https://search.yahoo.co.jp/realtime/search?p=%E5%81%9C%E9%9B%BB"
@@ -520,9 +518,9 @@
     }
   ],
   "sns_heatmap": {
-    "total_mentions": 0,
-    "top_region": "全国平穏",
-    "top_count": 0,
+    "total_mentions": 2,
+    "top_region": "関東・首都圏",
+    "top_count": 1,
     "regions": [
       {
         "id": "hokkaido",
@@ -556,12 +554,20 @@
         "lat": 35.6895,
         "lon": 139.6917,
         "zoom": 9,
-        "count": 0,
+        "count": 1,
         "level": "NORMAL",
         "color": "#10b981",
         "status_label": "平常・平穏",
-        "detected_words": [],
-        "sample_posts": []
+        "detected_words": [
+          "柏"
+        ],
+        "sample_posts": [
+          {
+            "keyword": "停電",
+            "time": "12/04 07:04",
+            "text": "やっぱ、 START 停電 END するような店怪しい… リーチもないし最悪😖💦💨#エクス・アリーナ柏 https://t.co/Qgkg4e4akh"
+          }
+        ]
       },
       {
         "id": "chubu",
@@ -595,12 +601,20 @@
         "lat": 34.6937,
         "lon": 135.5023,
         "zoom": 8,
-        "count": 0,
+        "count": 1,
         "level": "NORMAL",
         "color": "#10b981",
         "status_label": "平常・平穏",
-        "detected_words": [],
-        "sample_posts": []
+        "detected_words": [
+          "大阪"
+        ],
+        "sample_posts": [
+          {
+            "keyword": "通信障害",
+            "time": "12/04 05:34",
+            "text": "本日、大阪の映画館で観る予定のホラー映画のチケットが購入できたか不明なので、とりあえず梅田には行く🙂 START 通信障害 END 、復旧してないよね🫨"
+          }
+        ]
       },
       {
         "id": "chugoku",
@@ -657,6 +671,48 @@
     ],
     "ranking": [
       {
+        "id": "kanto",
+        "name": "関東・首都圏",
+        "lat": 35.6895,
+        "lon": 139.6917,
+        "zoom": 9,
+        "count": 1,
+        "level": "NORMAL",
+        "color": "#10b981",
+        "status_label": "平常・平穏",
+        "detected_words": [
+          "柏"
+        ],
+        "sample_posts": [
+          {
+            "keyword": "停電",
+            "time": "12/04 07:04",
+            "text": "やっぱ、 START 停電 END するような店怪しい… リーチもないし最悪😖💦💨#エクス・アリーナ柏 https://t.co/Qgkg4e4akh"
+          }
+        ]
+      },
+      {
+        "id": "kansai",
+        "name": "近畿・関西",
+        "lat": 34.6937,
+        "lon": 135.5023,
+        "zoom": 8,
+        "count": 1,
+        "level": "NORMAL",
+        "color": "#10b981",
+        "status_label": "平常・平穏",
+        "detected_words": [
+          "大阪"
+        ],
+        "sample_posts": [
+          {
+            "keyword": "通信障害",
+            "time": "12/04 05:34",
+            "text": "本日、大阪の映画館で観る予定のホラー映画のチケットが購入できたか不明なので、とりあえず梅田には行く🙂 START 通信障害 END 、復旧してないよね🫨"
+          }
+        ]
+      },
+      {
         "id": "hokkaido",
         "name": "北海道",
         "lat": 43.0642,
@@ -683,19 +739,6 @@
         "sample_posts": []
       },
       {
-        "id": "kanto",
-        "name": "関東・首都圏",
-        "lat": 35.6895,
-        "lon": 139.6917,
-        "zoom": 9,
-        "count": 0,
-        "level": "NORMAL",
-        "color": "#10b981",
-        "status_label": "平常・平穏",
-        "detected_words": [],
-        "sample_posts": []
-      },
-      {
         "id": "chubu",
         "name": "中部・東海",
         "lat": 35.1815,
@@ -713,19 +756,6 @@
         "name": "北陸",
         "lat": 36.5613,
         "lon": 136.6562,
-        "zoom": 8,
-        "count": 0,
-        "level": "NORMAL",
-        "color": "#10b981",
-        "status_label": "平常・平穏",
-        "detected_words": [],
-        "sample_posts": []
-      },
-      {
-        "id": "kansai",
-        "name": "近畿・関西",
-        "lat": 34.6937,
-        "lon": 135.5023,
         "zoom": 8,
         "count": 0,
         "level": "NORMAL",
@@ -806,130 +836,130 @@
   },
   "disaster_news": {
     "count": 15,
-    "disaster_count": 12,
+    "disaster_count": 4,
     "articles": [
       {
-        "title": "400トン重り海中から引き揚げ　川崎、クレーン解体時に落下(共同通信)",
-        "summary": "川崎市のJFEスチール東日本製鉄所敷地内で4月、クレーン解体中に約400トンの重りが落下して作業員5人が死傷した事故で、海中の重りが4日、引き揚げられた。神奈川県警は重りの損傷状況を確認し、事故原因を",
-        "pub_date": "12/04 10:56 JST",
-        "link": "https://news.yahoo.co.jp/articles/21dba57b62e53c3aad1f7c03042e2a64ad360fcd?source=rss",
+        "title": "5日(土)は貴重な日差し　6日(日)以降は長雨で警報級大雨のおそれも　東京は降水記録を更新か(ウェザーマップ)",
+        "summary": "12月最初の週末は天気の変わり目になりそうです。5日(土)は関東から西の太平洋側を中心にたっぷりと日差しが届きますが、6日(日)以降は広い範囲でぐずついた天気になって日差しが控えめになるでしょう。この",
+        "pub_date": "12/04 16:03 JST",
+        "link": "https://news.yahoo.co.jp/articles/2b46b28edfbd092e647a4b65c56974e4a6e2c14b?source=rss",
         "category": "国内・気象防災",
         "is_disaster": true
       },
       {
-        "title": "東京ドームシティ事故で書類送検　遊具落下で作業員死亡、業過致死(共同通信)",
-        "summary": "東京都文京区の遊園地「東京ドームシティアトラクションズ」で4月、定期点検中の遊具が落下して作業員の女性＝当時（24）＝が死亡した事故で、警視庁は4日までに、業務上過失致死の疑いで容疑者不詳のまま書類送",
-        "pub_date": "12/04 10:55 JST",
-        "link": "https://news.yahoo.co.jp/articles/55f6cfc689ce49f2d4086d5ea0e568b432ff45e6?source=rss",
+        "title": "総武本線　千葉駅－成東駅などで運転見合わせ　枯草燃える　JR東日本(テレビ朝日系（ANN）)",
+        "summary": "JR東日本によりますと、千葉県佐倉市の佐倉駅で4日午後2時4分ごろ、線路内で枯草が燃えた影響で、総武本線の千葉駅と成東駅の上下線、成田線の千葉駅と成田空港駅の上下線の間で運転を見合わせています。 佐倉",
+        "pub_date": "12/04 15:10 JST",
+        "link": "https://news.yahoo.co.jp/articles/b03cd13fb579cb8c62f56da2d67c6a0cef9fd3a3?source=rss",
         "category": "国内・気象防災",
         "is_disaster": true
       },
       {
-        "title": "【速報】ダンプカーでひき逃げか 1人死亡　東京・江戸川区(テレビ朝日系（ANN）)",
-        "summary": "東京・江戸川区の交差点でダンプカーと自転車の事故があり、自転車に乗っていたとみられる人が死亡しました。事故を起こした車は現場から逃走しています。 4日午前9時すぎ、江戸川区一之江の交差点で「人が倒れ、",
-        "pub_date": "12/04 10:49 JST",
-        "link": "https://news.yahoo.co.jp/articles/f51f9f18f33efdb55cf970d747b754efc1186969?source=rss",
+        "title": "総武本線 千葉駅ー成東駅などで運転見合わせ　枯草燃える　JR東日本(テレビ朝日系（ANN）)",
+        "summary": "JR東日本によりますと千葉県佐倉市の佐倉駅で午後2時4分ごろ、線路内で枯草が燃えた影響で、総武本線の千葉駅と成東駅の上下線、成田線の千葉駅と成田空港駅の上下線の間で運転を見合わせています。佐倉駅で停車",
+        "pub_date": "12/04 15:03 JST",
+        "link": "https://news.yahoo.co.jp/articles/d75fe154c9958bcddb4ef7de41ac836f71bb406f?source=rss",
         "category": "国内・気象防災",
         "is_disaster": true
       },
       {
-        "title": "千葉住宅火災 1人の遺体見つかる 不明の8歳男児か(ABEMA TIMES)",
-        "summary": "きょう未明、千葉県市川市で住宅が燃える火事があり、この家に住む8歳の男の子とみられる1人の遺体が見つかりました。【映像】住宅火災があった現場周辺の様子 午前0時15分ごろ、市川市中国分の2階建て住宅で",
-        "pub_date": "12/04 10:48 JST",
-        "link": "https://news.yahoo.co.jp/articles/17d825b67669252bd08e01286b9fc3df0d15d587?source=rss",
+        "title": "4人死亡クレーン事故 400tの重り海中から引き揚げ(ABEMA TIMES)",
+        "summary": "4月、川崎市でクレーンの解体作業中に重りが落下し、4人が死亡、1人がけがをした事故で、海に落ちた重りの引き揚げ作業が始まりました。【映像】落下した400トンの重りを引き揚げる様子 川崎市で4月、クレー",
+        "pub_date": "12/04 14:51 JST",
+        "link": "https://news.yahoo.co.jp/articles/324ef4603752658558498b91a07f73542ed9276b?source=rss",
         "category": "国内・気象防災",
         "is_disaster": true
       },
       {
-        "title": "交差点でダンプカーと自転車の事故　自転車に乗っていた男性死亡　ダンプカーは逃走　左折の際　自転車を巻き込んだか　東京・江戸川区(テレビ朝日系（ANN）)",
-        "summary": "東京・江戸川区の交差点でダンプカーと自転車の事故があり、自転車に乗っていたとみられる人が死亡しました。事故を起こした車は現場から逃走しています。午前9時過ぎ、江戸川区一之江の交差点で「人が倒れ、意識が",
-        "pub_date": "12/04 10:45 JST",
-        "link": "https://news.yahoo.co.jp/articles/c86e9d48100033bac545c18594c1f908d1332424?source=rss",
-        "category": "国内・気象防災",
-        "is_disaster": true
-      },
-      {
-        "title": "「ルフィ」リーダー格に死刑求刑、殺意なく死者1人でも死刑判決はありうる？ 弁護士が解説(弁護士ドットコムニュース)",
-        "summary": "「ルフィ」などと名乗る指示役らによる連続強盗事件で、リーダー格とされる渡辺優樹被告人の裁判員裁判で、検察側が12月2日、死刑を求刑したと報じられました。【画像】アスリートも盗撮被害にTBS NEWS",
-        "pub_date": "12/04 10:30 JST",
-        "link": "https://news.yahoo.co.jp/articles/9dd22b6c7ec3041869bc77a9d9907229f3a24735?source=rss",
-        "category": "国内・気象防災",
-        "is_disaster": true
-      },
-      {
-        "title": "フランスで建築家坂茂氏の展覧会　被災者支援の仮設住宅展示(共同通信)",
-        "summary": "【メッス共同】フランス東部メッスの美術館「ポンピドー・センター・メッス」で、同館を共同設計した建築家坂茂氏の展覧会が始まるのを前に、報道陣向けの内覧会が3日、開かれた。建築を通じて国内外の避難民や被災",
-        "pub_date": "12/04 10:09 JST",
-        "link": "https://news.yahoo.co.jp/articles/09950d5a46ebe5889a6a9c161daf7c3df9ac08f8?source=rss",
-        "category": "国内・気象防災",
-        "is_disaster": true
-      },
-      {
-        "title": "被災車両の撤去費、交付税で手当て(共同通信)",
-        "summary": "藤井比早之総務相は4日の記者会見で、被災した車両を自治体が撤去した費用のうち8割を、特別交付税で手当てすると発表した。8月の千葉豪雨を受けた対応。激甚災害に指定された豪雨などを対象とする。",
-        "pub_date": "12/04 10:04 JST",
-        "link": "https://news.yahoo.co.jp/articles/14d26ddae0bae95fa2400e61c35e9e7ff050ec82?source=rss",
-        "category": "国内・気象防災",
-        "is_disaster": true
-      },
-      {
-        "title": "「歩行者とトレーラーの事故」環七通りで80代女性はねられ重傷　ひき逃げか(テレビ朝日系（ANN）)",
-        "summary": "東京・世田谷区の環七通りで、80代の女性が車にはねられ重傷を負いました。警視庁は、ひき逃げ事件として逃げた車の行方を追っています。 3日、世田谷区代田の環七通りで「歩行者とトレーラーの事故」と、後続車",
-        "pub_date": "12/04 09:58 JST",
-        "link": "https://news.yahoo.co.jp/articles/55f7a1e941e160b963fbdb49464e5dc8d21d09a0?source=rss",
-        "category": "国内・気象防災",
-        "is_disaster": true
-      },
-      {
-        "title": "コンビニ店やブランド品買い取り店で窃盗被害相次ぐ　茨城・古河市(テレビ朝日系（ANN）)",
-        "summary": "茨城県古河市内のコンビニ店などで、窓ガラスが割られ、商品が盗まれる被害が相次ぎ、警察が窃盗事件として調べています。 警察によりますと、4日午前1時ごろからおよそ1時間、古河市内のコンビニ店と2カ所のブ",
-        "pub_date": "12/04 09:55 JST",
-        "link": "https://news.yahoo.co.jp/articles/84459c5a7c32aed4cdcecc7221a097ac5c8bdd21?source=rss",
-        "category": "国内・気象防災",
-        "is_disaster": true
-      },
-      {
-        "title": "千葉・市川市で住宅火災 8歳男児が安否不明(ABEMA TIMES)",
-        "summary": "きょう未明、千葉県市川市で住宅が燃える火事があり、この家に住む8歳の男の子の安否が分からなくなっています。【映像】現場周辺の様子 午前0時15分ごろ、市川市中国分の2階建て住宅で「1階の窓から火が出て",
-        "pub_date": "12/04 09:33 JST",
-        "link": "https://news.yahoo.co.jp/articles/c7020e035ec3ec4702e7388b40b663c75fd06143?source=rss",
-        "category": "国内・気象防災",
-        "is_disaster": true
-      },
-      {
-        "title": "千葉で住宅火災、1人死亡　8歳男児行方分からず(共同通信)",
-        "summary": "4日午前0時15分ごろ、千葉県市川市の2階建て住宅で「1階の窓から火が出ている」と近隣住民から119番があった。市川署などによると、3人が病院に搬送されたほか、焼け跡から1人の遺体が見つかった。この家",
-        "pub_date": "12/04 09:06 JST",
-        "link": "https://news.yahoo.co.jp/articles/de350b29b0fc57cc820fd7ed426592b3afac43a5?source=rss",
-        "category": "国内・気象防災",
-        "is_disaster": true
-      },
-      {
-        "title": "マンション空室税案を可決　神戸市中心部、全国初(共同通信)",
-        "summary": "神戸市議会は4日の本会議で、市中心部にあるマンションのうち、居住実態がない空室の所有者に新税を課す条例案を賛成多数で可決した。マンションに限った空き家税は全国で初めて。市は、総務相の同意を得た上で、2",
-        "pub_date": "12/04 10:58 JST",
-        "link": "https://news.yahoo.co.jp/articles/fe98210ed2d719086eb151f7f6496c0291af4a16?source=rss",
+        "title": "関文科大臣　就任当日も政治資金パーティー明らかに　4月以降も4回　官僚出席なし(テレビ朝日系（ANN）)",
+        "summary": "関文部科学大臣は、大臣就任当日の9月17日にも政治資金パーティーを開催していたことを明らかにしました。【公明党・川村雄大参院議員】「大臣就任当日に政治資金パーティーを開催したことについて、（自粛を定め",
+        "pub_date": "12/04 16:03 JST",
+        "link": "https://news.yahoo.co.jp/articles/3ca93373266dea490ee61b4e611ac6fdca39f836?source=rss",
         "category": "国内・気象防災",
         "is_disaster": false
       },
       {
-        "title": "神戸市のマンション空室税条例案が可決(共同通信)",
-        "summary": "神戸市議会は4日の本会議で、市中心部にあるマンションのうち、居住実態がない空室の所有者に新税を課す条例案を賛成多数で可決した。マンションに限った空き家税は全国で初めて。",
-        "pub_date": "12/04 10:57 JST",
-        "link": "https://news.yahoo.co.jp/articles/9140d813cb0a04af4c8acdad97e97c3517ce2169?source=rss",
+        "title": "歴代7人の「佐賀県知事」の軌跡　昭和、平成、令和…時代の流れの中で知事が歴史に刻んだ“県政の変遷”を振り返る(FNNプライムオンライン)",
+        "summary": "佐賀県知事選挙が告示され選挙戦がスタートした。リーダーの選択は県民の暮らしの選択であることは言うまでもない。歴代7人の知事が県政に向き合ってきた軌跡を振り返る。※記事中の敬称略【画像】県庁生え抜きの知",
+        "pub_date": "12/04 16:03 JST",
+        "link": "https://news.yahoo.co.jp/articles/89d89fda4627116e0607f7721522a13ebabcb994?source=rss",
         "category": "国内・気象防災",
         "is_disaster": false
       },
       {
-        "title": "女性殺害し壁に遺棄、男に拘禁20年求刑(共同通信)",
-        "summary": "北海道日高町で昨年12月、看護師の女性を殺害し、自身が経営する飲食店の壁の内側に遺体を隠したとして殺人と死体遺棄の罪に問われた男（50）の裁判員裁判が4日、札幌地裁で開かれ、検察側は拘禁刑20年を求刑",
-        "pub_date": "12/04 10:57 JST",
-        "link": "https://news.yahoo.co.jp/articles/039a9f2d6d06c27d8b385cf2a920e3ebe46595ce?source=rss",
+        "title": "社説：捜査で情報抽出　「違法」重く受け止めよ(京都新聞)",
+        "summary": "法を逸脱した捜査機関と、それを容認する裁判官に、厳しく「待った」をかけた。 犯罪捜査で容疑者らのスマートフォンのデータなどを令状に基づき提出させる改正刑事訴訟法の「電磁的記録提供命令」を巡り、最高裁は",
+        "pub_date": "12/04 16:00 JST",
+        "link": "https://news.yahoo.co.jp/articles/09103895624ba8884029e5112536d032ad0deaef?source=rss",
+        "category": "国内・気象防災",
+        "is_disaster": false
+      },
+      {
+        "title": "市役所保管の遺留金 約511万円詐取か 職員の男逮捕(ABEMA TIMES)",
+        "summary": "東京・府中市役所に保管されている遺留金およそ511万円を盗んだとして、市役所職員の男が逮捕されました。【映像】連行される容疑者の様子 府中市役所の職員・岡田駿容疑者（24）は、5月から8月にかけて市役",
+        "pub_date": "12/04 16:00 JST",
+        "link": "https://news.yahoo.co.jp/articles/dcd5030fef302c2764059c10fbd8d351f19b8131?source=rss",
+        "category": "国内・気象防災",
+        "is_disaster": false
+      },
+      {
+        "title": "情報番組の駅のホーム“自己防衛策”が「突き落とされる前提」と大炎上、ズレた論点に視聴者の怒り(週刊女性PRIME)",
+        "summary": "JR馬喰町駅で女子大学生が突き落とされた事件を受け、ホームドアの設置を求める声が上がる中、テレビの情報番組が紹介した「ホームでの立ち方」が波紋を広げている。突然押された際に備える自衛策に、SNSでは「",
+        "pub_date": "12/04 16:00 JST",
+        "link": "https://news.yahoo.co.jp/articles/7ff13337a73102c51b8a58c0582e4ad04cb48c0c?source=rss",
+        "category": "国内・気象防災",
+        "is_disaster": false
+      },
+      {
+        "title": "職場のストレス1位は「手柄の横取り」、自分の成果とキャリアを守る対処法(Forbes JAPAN)",
+        "summary": "同僚に自分の成果を横取りされるのは、単に腹が立つだけでは済まない問題だ。フレックスジョブズ（FlexJobs）の「2026年職場文化レポート」によると、調査対象となった働く人々の65%が、成果の横取り",
+        "pub_date": "12/04 16:00 JST",
+        "link": "https://news.yahoo.co.jp/articles/0b852d05212456a4af39a6085872f77644f72dec?source=rss",
+        "category": "国内・気象防災",
+        "is_disaster": false
+      },
+      {
+        "title": "タクシー運転手の男 客の女性宅に侵入し性的暴行か(ABEMA TIMES)",
+        "summary": "東京・足立区でタクシー運転手の男が客として乗せた女性の自宅に侵入し、性的暴行を加えたとして逮捕されました。【映像】連行される容疑者の様子 タクシー運転手の石原翔容疑者（32）は先月8日、客として乗車し",
+        "pub_date": "12/04 15:57 JST",
+        "link": "https://news.yahoo.co.jp/articles/8c1c3f2f0cb92162db88390655eab6eba27632e7?source=rss",
+        "category": "国内・気象防災",
+        "is_disaster": false
+      },
+      {
+        "title": "中村哲医師、没後7年で追悼行事　福岡・大牟田で、遺志継ぎ平和を(共同通信)",
+        "summary": "アフガニスタンなどで人道支援に取り組んだ中村哲医師が殺害されてから4日で7年となり、かつて医師として勤務した福岡県大牟田市内で、追悼行事が開かれた。中村さんが現地代表を務めた非政府組織（NGO）「ペシ",
+        "pub_date": "12/04 15:56 JST",
+        "link": "https://news.yahoo.co.jp/articles/0647c101c745c7e9aa4e4c5baddcf260d4b48f91?source=rss",
+        "category": "国内・気象防災",
+        "is_disaster": false
+      },
+      {
+        "title": "アレフ調査巡り公安庁係官2人の付審判決定(共同通信)",
+        "summary": "公安調査庁によるオウム真理教の後継団体「アレフ」メンバーへの調査を巡り、名古屋地裁が係官2人について、団体規制法の職権乱用罪で刑事裁判にかける付審判決定をしたことが4日、分かった。",
+        "pub_date": "12/04 15:56 JST",
+        "link": "https://news.yahoo.co.jp/articles/6d1df77661ed27f30daebe8d6c08363da3ae7a39?source=rss",
+        "category": "国内・気象防災",
+        "is_disaster": false
+      },
+      {
+        "title": "国民、浅野副代表を処分へ　議員会館のパーティー利用申請で(共同通信)",
+        "summary": "国民民主党の榛葉賀津也幹事長は4日の記者会見で、労働組合系の政治団体による衆院議員会館での政治資金パーティー開催を受け、利用を申請した浅野哲副代表を党として処分すると表明した。会館での政治資金パーティ",
+        "pub_date": "12/04 15:53 JST",
+        "link": "https://news.yahoo.co.jp/articles/74fc49f76df230d493ae95bf313726bae9eb1ada?source=rss",
+        "category": "国内・気象防災",
+        "is_disaster": false
+      },
+      {
+        "title": "家賃タダの議員会館で「1人9万円パーティ」の衝撃。元朝日記者・今野忍が斬る、議員定数削減よりも先にメスを入れるべき“3つの財布”(SPA!)",
+        "summary": "―［今野忍の政治裏読みガイド 永田町［壁耳］ノート］―12月1日の衆院本会議で可決・通過する見通しの議員定数削減法案。今なお野党は大反対の声をあげているが、それもそのはず、実は予算削減効果は微々たるも",
+        "pub_date": "12/04 15:51 JST",
+        "link": "https://news.yahoo.co.jp/articles/aa0913662dfd67b4b40cd96c3ea1ec95c709363e?source=rss",
         "category": "国内・気象防災",
         "is_disaster": false
       }
     ],
-    "last_updated": "2026-12-04 11:00:47 JST"
+    "last_updated": "2026-12-04 16:06:30 JST"
   },
   "live_media": {
     "default_camera_id": "cam_nagoya_station",
@@ -950,10 +980,10 @@
         "category": "気象特番",
         "provider": "ウェザーニューズ",
         "handle": "@weathernews",
-        "video_id": "L1L2WrdHq8I",
+        "video_id": "L3IHVyQ3Uf4",
         "description": "24時間365日最新の雨雲レーダー、台風進路、地震・津波・気象警報を生解説。",
-        "embed_url": "https://www.youtube.com/embed/L1L2WrdHq8I?autoplay=0&rel=0",
-        "watch_url": "https://www.youtube.com/watch?v=L1L2WrdHq8I"
+        "embed_url": "https://www.youtube.com/embed/L3IHVyQ3Uf4?autoplay=0&rel=0",
+        "watch_url": "https://www.youtube.com/watch?v=L3IHVyQ3Uf4"
       },
       {
         "id": "stream_tbsnews",
@@ -961,10 +991,10 @@
         "category": "全国報道",
         "provider": "TBS / JNN",
         "handle": "@tbsnewsdig",
-        "video_id": "8o2U638IS6c",
+        "video_id": "uQJ46GcAk10",
         "description": "JNN28局の取材網による全国災害・事件・事故の最新ニュースを常時生配信。",
-        "embed_url": "https://www.youtube.com/embed/8o2U638IS6c?autoplay=0&rel=0",
-        "watch_url": "https://www.youtube.com/watch?v=8o2U638IS6c"
+        "embed_url": "https://www.youtube.com/embed/uQJ46GcAk10?autoplay=0&rel=0",
+        "watch_url": "https://www.youtube.com/watch?v=uQJ46GcAk10"
       },
       {
         "id": "stream_ntvnews",
@@ -972,10 +1002,10 @@
         "category": "全国報道",
         "provider": "日本テレビ / NNN",
         "handle": "@ntv_news",
-        "video_id": "h74sWknlPa0",
+        "video_id": "PXp9HRh5Cmg",
         "description": "日本テレビ系列の24時間ニュース生配信。緊急時は災害特番に切り替え。",
-        "embed_url": "https://www.youtube.com/embed/h74sWknlPa0?autoplay=0&rel=0",
-        "watch_url": "https://www.youtube.com/watch?v=h74sWknlPa0"
+        "embed_url": "https://www.youtube.com/embed/PXp9HRh5Cmg?autoplay=0&rel=0",
+        "watch_url": "https://www.youtube.com/watch?v=PXp9HRh5Cmg"
       },
       {
         "id": "stream_annnews",
@@ -983,10 +1013,10 @@
         "category": "全国報道",
         "provider": "テレビ朝日 / ANN",
         "handle": "@ANNnewsCH",
-        "video_id": "FayFsKfs4YI",
+        "video_id": "hfCaW4eZmwc",
         "description": "テレビ朝日系列の最新ニュース生配信。台風・地震時の緊急報道に対応。",
-        "embed_url": "https://www.youtube.com/embed/FayFsKfs4YI?autoplay=0&rel=0",
-        "watch_url": "https://www.youtube.com/watch?v=FayFsKfs4YI"
+        "embed_url": "https://www.youtube.com/embed/hfCaW4eZmwc?autoplay=0&rel=0",
+        "watch_url": "https://www.youtube.com/watch?v=hfCaW4eZmwc"
       },
       {
         "id": "stream_fnnnews",
@@ -994,10 +1024,10 @@
         "category": "全国報道",
         "provider": "フジテレビ / FNN",
         "handle": "@FNNnewsCH",
-        "video_id": "lQSfz4Tk-Ao",
+        "video_id": "XOBJ7MGxCO0",
         "description": "フジテレビ・FNN各局による最新ニュース・大雨台風地震等の緊急特番を生配信。",
-        "embed_url": "https://www.youtube.com/embed/lQSfz4Tk-Ao?autoplay=0&rel=0",
-        "watch_url": "https://www.youtube.com/watch?v=lQSfz4Tk-Ao"
+        "embed_url": "https://www.youtube.com/embed/XOBJ7MGxCO0?autoplay=0&rel=0",
+        "watch_url": "https://www.youtube.com/watch?v=XOBJ7MGxCO0"
       }
     ],
     "cameras": [
